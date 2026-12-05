@@ -28,7 +28,7 @@
       "url": "https://ozarland.com/",
       "logo": "https://ozarland.com/assets/favicon.svg",
       "description": "An open space where OpenStack operators share what they learn running it: runbooks, a lab, deployment patterns and production memos.",
-      "sameAs": ["https://github.com/OzarLand"],
+      "sameAs": ["https://github.com/OzarLand", "https://academy.ozarland.com/", "https://book.ozarland.com/"],
       "founder": {"@id": "https://ozarland.com/#founder"}
     },
     {
@@ -40,6 +40,25 @@
       "url": "https://ozarland.com/#about",
       "knowsAbout": ["OpenStack", "Kolla-Ansible", "Day-2 operations", "Private cloud operations", "Incident response"],
       "sameAs": ["https://www.linkedin.com/in/soufian-zaouam/", "https://github.com/soufian-zaouam"]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://ozarland.com/#book",
+      "name": "OpenStack, the Day After Tomorrow",
+      "url": "https://book.ozarland.com/",
+      "author": {"@id": "https://ozarland.com/#founder"},
+      "publisher": {"@id": "https://ozarland.com/#organization"},
+      "inLanguage": "en",
+      "about": ["OpenStack", "Private cloud operations"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://academy.ozarland.com/#website",
+      "name": "OzarLand Academy",
+      "url": "https://academy.ozarland.com/",
+      "description": "Learn to run OpenStack, step by step: discover, deploy, operate, intervene, go to production.",
+      "inLanguage": "en",
+      "publisher": {"@id": "https://ozarland.com/#organization"}
     },
     {
       "@type": "WebSite",
@@ -228,8 +247,8 @@
     <div class="plate ornate">
       <h1 id="title">OzarLand</h1>
       <p class="tagline">A shared land for better OpenStack operations.</p>
-      <p class="lead">OpenStack operators share what they learn running it: a learning path, runbooks by symptom and
-      first-hand experience. Free and Apache-2.0.</p>
+      <p class="lead">OzarLand is a free, Apache-2.0 space where OpenStack operators share what they learn running it:
+      a learning path, runbooks by symptom and first-hand experience.</p>
       <p class="actions">
         <a class="cta primary" href="https://academy.ozarland.com/">Start learning</a>
         <a class="cta" href="https://github.com/OzarLand/ozarland/discussions">Ask a question</a>

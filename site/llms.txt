@@ -1,0 +1,44 @@
+# OzarLand
+
+> OzarLand is a free, Apache-2.0 space where OpenStack operators share what they learn running it: a learning path
+> (OzarLand Academy), runbooks by symptom, deployment patterns, Kolla-Ansible Day-2 studies and production memos.
+> Pages state how they were checked (draft, lab-verified, validated) and the OpenStack releases they were observed on.
+
+OzarLand was started by Soufian Zaouam, a platform engineer who has operated OpenStack in production for more than
+five years and wrote the book *OpenStack, the Day After Tomorrow*. Content is in English. Each academy site has its
+own llms.txt with the list of its pages, and every academy page is also published as Markdown (index.md next to
+the page).
+
+## OzarLand Academy
+
+- [OzarLand Academy](https://academy.ozarland.com/): the learning path, one module per step; its llms.txt lists every module
+- [VM runbooks](https://academy.ozarland.com/runbooks/): symptom-driven runbooks for instance and hypervisor problems, read-only checks first
+- [Kolla-Ansible Academy](https://academy.ozarland.com/day2/): Kolla-Ansible Day-2 operations learned from the source code, one study per OpenStack release (default 2026.1)
+- [Deployment patterns](https://academy.ozarland.com/deploy/): ways to deploy OpenStack with Kolla-Ansible, compared rather than prescribed
+- [Quick lab](https://academy.ozarland.com/lab/): a disposable OpenStack lab on cloud VMs in about an hour, with break-and-repair exercises
+- [Production guide](https://academy.ozarland.com/production/): visual memos for production, one operational lesson per page
+- [OKD OpenStack lab](https://academy.ozarland.com/okd/): OpenStack run by Kubernetes operators on OKD, for operators who know Kolla-Ansible
+- [Advanced topics](https://academy.ozarland.com/advanced/): compute and network virtualization, live migration, Open vSwitch and OVN
+- [Operator skills](https://academy.ozarland.com/skills/): Agent Skills that make Claude follow a senior OpenStack operator's method
+- [LUMO's village](https://academy.ozarland.com/village/): the basic concepts of OpenStack, told as a story
+
+## Runbooks often needed during an incident
+
+- [Compute host failure: fence before you evacuate](https://academy.ozarland.com/runbooks/recovery/compute-host-failure-fence-before-evacuate/)
+- [nova-compute is down, the instances still run](https://academy.ozarland.com/runbooks/recovery/nova-compute-down-instances-still-running/)
+- [RabbitMQ partitioned or blocked by an alarm: MessagingTimeout everywhere](https://academy.ozarland.com/runbooks/recovery/rabbitmq-partition-or-alarm-rpc-timeouts/)
+- [Galera cluster lost quorum: every API fails on database errors](https://academy.ozarland.com/runbooks/recovery/galera-cluster-lost-quorum-database-unavailable/)
+- ["No valid host was found" although capacity exists](https://academy.ozarland.com/runbooks/scheduling/no-valid-host-with-free-capacity/)
+- [Instance stuck in BUILD waiting for vif_plugged](https://academy.ozarland.com/runbooks/lifecycle/instance-stuck-in-build-waiting-for-vif-plugged/)
+
+## Community
+
+- [Discussions](https://github.com/OzarLand/ozarland/discussions): questions and field experience
+- [First contribution](https://github.com/OzarLand/ozarland/blob/main/newcomers/first-contribution.md)
+- [How OzarLand is built](https://github.com/OzarLand/ozarland/blob/main/docs/how-ozarland-is-built.md): review policy and what makes a page trustworthy
+- [Source code](https://github.com/OzarLand): every repository, Apache-2.0
+
+## Optional
+
+- [OpenStack, the Day After Tomorrow](https://book.ozarland.com/): the book behind OzarLand
+- [Legal notice and privacy](https://ozarland.com/legal/)
