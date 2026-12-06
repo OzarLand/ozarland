@@ -22,6 +22,10 @@ the page).
 - [Operator skills](https://academy.ozarland.com/skills/): Agent Skills that make Claude follow a senior OpenStack operator's method
 - [LUMO's village](https://academy.ozarland.com/village/): the basic concepts of OpenStack, told as a story
 
+## OzarLand AI
+
+- [OzarLand AI](https://ai.ozarland.com/): learn AI from zero, then run it on OpenStack (models, GPUs, Nova and Kolla-Ansible, serving, AI for operators); its llms.txt lists every page
+
 ## Runbooks often needed during an incident
 
 - [Compute host failure: fence before you evacuate](https://academy.ozarland.com/runbooks/recovery/compute-host-failure-fence-before-evacuate/)
