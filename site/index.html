@@ -88,7 +88,7 @@
     --canvas: #fbf4e4; --surface: #fffdf8; --raised: #f3e3c3; --text: #152a50; --muted: #4e5a6d;
     --link: #0f62a6; --primary: #1f3a6b; --primary-text: #ffffff; --border: #c4904f; --leather: #6b4220;
     --focus: #f0b440; --keyline: #152a50; --header: #152a50; --header-text: #fbf4e4;
-    --village: #5b7f2a; --lab: #1e9fb5; --deploy: #2f6fd0; --day2: #c4904f; --runbooks: #2c7a43; --production: #b55a3a; --okd: #1f3a6b; --skills: #6e5a9e; --book: #6b4220;
+    --village: #5b7f2a; --lab: #1e9fb5; --deploy: #2f6fd0; --day2: #c4904f; --runbooks: #2c7a43; --production: #b55a3a; --okd: #1f3a6b; --skills: #6e5a9e; --book: #6b4220; --ai: #0f766e;
     --tile: url("assets/home/parchment-tile.webp");
     --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   }
@@ -97,7 +97,7 @@
       --canvas: #11151a; --surface: #1c2433; --raised: #202b3a; --text: #f3e3c3; --muted: #b2bdca;
       --link: #74b7ee; --primary: #f0b440; --primary-text: #11151a; --border: #8b7355; --leather: #d9a865;
       --keyline: #f3e3c3; --header: #142038; --header-text: #fbf4e4;
-      --village: #a6c96a; --lab: #4cc3d6; --deploy: #8fb0e6; --day2: #d9a865; --runbooks: #70c78a; --production: #e0825f; --okd: #a9bde6; --skills: #c3b2e6; --book: #d9a865;
+      --village: #a6c96a; --lab: #4cc3d6; --deploy: #8fb0e6; --day2: #d9a865; --runbooks: #70c78a; --production: #e0825f; --okd: #a9bde6; --skills: #c3b2e6; --book: #d9a865; --ai: #5fd0c4;
       --tile: none;
     }
   }
@@ -310,6 +310,20 @@
     </div>
   </section>
 
+  <section aria-labelledby="ai">
+    <h2 id="ai">OzarLand AI</h2>
+    <p class="intro">Learn AI from zero, then run it on OpenStack: five steps on <a href="https://ai.ozarland.com/">ai.ozarland.com</a>,
+    one idea per page, every claim sourced.</p>
+    <ol class="trail">
+      <li class="stop" style="--accent: var(--ai)"><p class="step">Step 1</p><p class="name"><a href="https://ai.ozarland.com/understand/">Understand AI</a></p><p>What a model is and how it answers.</p></li>
+      <li class="stop" style="--accent: var(--ai)"><p class="step">Step 2</p><p class="name"><a href="https://ai.ozarland.com/hardware/">The hardware</a></p><p>GPUs, their memory, and how to share one.</p></li>
+      <li class="stop" style="--accent: var(--ai)"><p class="step">Step 3</p><p class="name"><a href="https://ai.ozarland.com/gpus/">GPUs in OpenStack</a></p><p>Passthrough, vGPU, Placement and Kolla-Ansible.</p></li>
+      <li class="stop" style="--accent: var(--ai)"><p class="step">Step 4</p><p class="name"><a href="https://ai.ozarland.com/run/">Run AI on OpenStack</a></p><p>Serve a model, size it, operate it.</p></li>
+      <li class="stop" style="--accent: var(--ai)"><p class="step">Step 5</p><p class="name"><a href="https://ai.ozarland.com/operators/">AI for operators</a></p><p>Assistants, skills and safety rules.</p></li>
+    </ol>
+    <p class="actions" style="margin-top: 1rem"><a class="cta primary" href="https://ai.ozarland.com/">Start with AI</a></p>
+  </section>
+
   <section aria-labelledby="community">
     <h2 id="community">The community</h2>
     <div class="spread">
@@ -371,6 +385,8 @@
         <span>The decisions that matter in production.</span></li>
       <li style="--accent: var(--skills)"><strong><a href="https://academy.ozarland.com/skills/">Operator skills</a></strong>
         <span>My operating method, for an AI assistant.</span></li>
+      <li style="--accent: var(--ai)"><strong><a href="https://ai.ozarland.com/">OzarLand AI</a></strong>
+        <span>AI from zero, then on OpenStack.</span></li>
       <li style="--accent: var(--lab)"><strong><a href="https://academy.ozarland.com/lab/">Quick lab</a></strong>
         <span>A disposable OpenStack to break and repair.</span></li>
     </ul>
