@@ -50,8 +50,8 @@ experience.
 | You are… | Go to |
 |---|---|
 | 🌱 **New to OpenStack** | [Cloud basics](https://academy.ozarland.com/village/): why each piece of a cloud exists, then the [newcomer path](newcomers/README.md): five short pages, read in order |
-| 🎓 **Learning step by step** | [OzarLand Academy](https://academy.ozarland.com/): one learning path that starts with the basic concepts (stop 0) and goes through seven stops, from a disposable lab to production and beyond |
-| 🧪 **Want to try OpenStack** | [Quick lab](https://academy.ozarland.com/lab/): one VM, about one hour, one command to delete it |
+| 🎓 **Learning step by step** | [The path](https://ozarland.com/#path): six stages, Understand, Use, Deploy, Operate, Repair, Advanced, with pages to read and labs in your browser |
+| 🧪 **Want to try OpenStack** | [Labs in your browser](https://labs.ozarland.com/), with nothing to install, or the [Quick lab](https://academy.ozarland.com/lab/): one VM, about one hour, one command to delete it |
 | 🔧 **Fixing a problem with a VM** | [VM runbooks](https://academy.ozarland.com/runbooks/#index): step-by-step guides to diagnose and fix a known problem; find your symptom |
 | 🏗️ **Deploying a platform** | [Deployment patterns](https://academy.ozarland.com/deploy/#index): how platforms are built with Kolla-Ansible, today from lab deployments, and what each choice implies |
 | 🤖 **Using an AI assistant on call** | [Operator skills](https://academy.ozarland.com/skills/): Claude skills that apply this knowledge and say how well each procedure was tested |

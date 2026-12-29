@@ -1,0 +1,37 @@
+/* The bar of the path, the same at the top of the five sites. The original is in OzarLand/ozarland,
+   site/assets/bar.css; the other sites copy it as it is, with site/path.json. Sizes are in pixels: the text size of
+   the page around it differs from site to site. */
+.ozb, .ozb * { box-sizing: border-box; }
+.ozb { position: relative; z-index: 5; background: #04101e; color: #e6f3fc; border-bottom: 1px solid #22425f; font: 500 16px/1.4 Archivo, system-ui, sans-serif; }
+.ozb a { color: #e6f3fc; text-decoration: none; }
+.ozb a:hover { color: #7fdcff; }
+.ozb a:focus-visible, .ozb summary:focus-visible { outline: 3px solid #e6f3fc; outline-offset: -3px; }
+.ozb__row { display: flex; align-items: stretch; gap: 24px; max-width: 1392px; min-height: 68px; margin: 0 auto; padding: 0 24px; }
+.ozb__brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 600; font-stretch: 112%; }
+.ozb__brand img { display: block; width: 30px; height: 30px; }
+.ozb__stages { display: flex; margin: 0 auto; }
+.ozb__stages a { display: flex; align-items: center; gap: 7px; padding: 0 13px; border-block: 3px solid transparent; }
+.ozb__stages span, .ozb__pick span { color: #a3bdd0; }
+.ozb a[aria-current], .ozb a[aria-current] span { color: #7fdcff; }
+.ozb__stages a[aria-current] { border-bottom-color: #7fdcff; }
+.ozb__side { display: flex; align-items: center; gap: 8px; }
+.ozb__side a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border: 1px solid #22425f; border-radius: 4px; }
+.ozb__side a.ozb__incident { border-color: #6b2a30; background: #1d0b12; color: #ff8a7d; }
+.ozb__side a.ozb__incident:hover { color: #e6f3fc; }
+.ozb__pick { display: none; border-top: 1px solid #22425f; background: #0a2036; }
+.ozb__pick summary { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 20px; cursor: pointer; list-style: none; }
+.ozb__pick summary::-webkit-details-marker { display: none; }
+.ozb__pick summary::after { content: "All stages"; color: #7fdcff; text-decoration: underline; text-underline-offset: 0.2em; }
+.ozb__pick a { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 20px; border-top: 1px solid #22425f; }
+@media (max-width: 1080px) {
+  .ozb__stages { display: none; }
+  .ozb__side { margin-left: auto; }
+  .ozb__pick { display: block; }
+}
+@media (max-width: 480px) {
+  .ozb__row { min-height: 60px; padding: 0 14px; gap: 10px; }
+  .ozb__brand { font-size: 18px; gap: 8px; }
+  .ozb__brand img { width: 26px; height: 26px; }
+  .ozb__side a { padding: 0 10px; }
+}
+@media print { .ozb { display: none; } }

@@ -1,0 +1,369 @@
+{
+  "stages": [
+    {
+      "id": "understand",
+      "name": "Understand",
+      "about": "What a cloud is made of",
+      "who": "You have never seen OpenStack.",
+      "can": "Name each piece of a cloud, and say why it exists.",
+      "groups": [
+        {
+          "title": "The services",
+          "steps": [
+            {"kind": "read", "title": "Why build a cloud?", "url": "https://academy.ozarland.com/village/01-why-build-a-village/"},
+            {"kind": "read", "title": "The services are deployed", "url": "https://academy.ozarland.com/village/02-the-town-hall-takes-shape/"},
+            {"kind": "read", "title": "Who may ask for what", "url": "https://academy.ozarland.com/village/03-the-register-and-the-passes/"},
+            {"kind": "read", "title": "Projects and quotas", "url": "https://academy.ozarland.com/village/04-neris-file/"}
+          ]
+        },
+        {
+          "title": "The first instance",
+          "steps": [
+            {"kind": "read", "title": "The servers that run the machines", "url": "https://academy.ozarland.com/village/05-the-shared-fields/"},
+            {"kind": "read", "title": "Choosing a host", "url": "https://academy.ozarland.com/village/06-the-resource-register/"},
+            {"kind": "read", "title": "An image and a flavor", "url": "https://academy.ozarland.com/village/07-an-image-and-a-flavor/"},
+            {"kind": "read", "title": "The network and its ports", "url": "https://academy.ozarland.com/village/08-the-network-and-its-attachments/"},
+            {"kind": "read", "title": "The first instance", "url": "https://academy.ozarland.com/village/09-neris-first-house/"}
+          ]
+        },
+        {
+          "title": "Reaching and keeping",
+          "steps": [
+            {"kind": "read", "title": "Reaching it from outside", "url": "https://academy.ozarland.com/village/10-the-bridge-to-the-outside/"},
+            {"kind": "read", "title": "What may enter: security groups", "url": "https://academy.ozarland.com/village/11-the-rules-at-the-doors/"},
+            {"kind": "read", "title": "A disk that stays, and an object store", "url": "https://academy.ozarland.com/village/12-the-attached-disk-and-the-archive/"}
+          ]
+        },
+        {
+          "title": "Behind the scenes",
+          "steps": [
+            {"kind": "read", "title": "Three ways to ask", "url": "https://academy.ozarland.com/village/13-three-windows/"},
+            {"kind": "read", "title": "Behind the APIs", "url": "https://academy.ozarland.com/village/14-behind-the-town-hall/"},
+            {"kind": "read", "title": "Four more services", "url": "https://academy.ozarland.com/village/15-the-specialised-workshops/"},
+            {"kind": "read", "title": "It runs. What now?", "url": "https://academy.ozarland.com/village/16-the-village-runs/"},
+            {"kind": "read", "title": "The OpenStack services, for operators", "url": "https://github.com/OzarLand/ozarland/blob/main/newcomers/openstack-services.md"}
+          ]
+        }
+      ],
+      "look": [
+        {"title": "Glossary", "url": "https://github.com/OzarLand/ozarland/blob/main/newcomers/glossary.md"}
+      ]
+    },
+    {
+      "id": "use",
+      "name": "Use",
+      "about": "Create VMs, networks and disks",
+      "who": "You know the words, and want to type commands.",
+      "can": "Put an application online on a cloud that someone else runs.",
+      "groups": [
+        {
+          "title": "First steps",
+          "steps": [
+            {"kind": "lab", "title": "Look around a cloud", "url": "https://labs.ozarland.com/labs/look-around/", "minutes": 10},
+            {"kind": "lab", "title": "Create your first VM", "url": "https://labs.ozarland.com/labs/first-vm/", "minutes": 15},
+            {"kind": "lab", "title": "Create a private network and its router", "url": "https://labs.ozarland.com/labs/private-network/", "minutes": 15},
+            {"kind": "lab", "title": "Reach a VM from outside", "url": "https://labs.ozarland.com/labs/floating-ip/", "minutes": 15}
+          ]
+        },
+        {
+          "title": "Everyday work",
+          "steps": [
+            {"kind": "lab", "title": "Give a VM a disk of its own", "url": "https://labs.ozarland.com/labs/own-disk/", "minutes": 15},
+            {"kind": "lab", "title": "A door for each role", "url": "https://labs.ozarland.com/labs/door-for-each/", "minutes": 20},
+            {"kind": "lab", "title": "The project is full", "url": "https://labs.ozarland.com/labs/over-quota/", "minutes": 15},
+            {"kind": "lab", "title": "Leave nothing behind", "url": "https://labs.ozarland.com/labs/tidy-up/", "minutes": 20}
+          ]
+        },
+        {
+          "title": "When it does not work",
+          "steps": [
+            {"kind": "lab", "title": "The cloud refuses your VM", "url": "https://labs.ozarland.com/labs/refused-vm/", "minutes": 15},
+            {"kind": "lab", "title": "A VM that nobody can reach", "url": "https://labs.ozarland.com/labs/unreachable-vm/", "minutes": 15},
+            {"kind": "lab", "title": "No valid host was found", "url": "https://labs.ozarland.com/labs/no-valid-host/", "minutes": 20}
+          ]
+        },
+        {
+          "title": "On your own",
+          "steps": [
+            {"kind": "lab", "title": "Open a bookshop, alone", "url": "https://labs.ozarland.com/labs/first-app/", "minutes": 40}
+          ]
+        }
+      ],
+      "look": [
+        {"title": "Playground", "url": "https://labs.ozarland.com/labs/playground/"}
+      ]
+    },
+    {
+      "id": "deploy",
+      "name": "Deploy",
+      "about": "From empty servers to a cloud",
+      "who": "You can use a cloud, and want to build one.",
+      "can": "Deploy OpenStack with Kolla-Ansible, and explain each choice.",
+      "groups": [
+        {
+          "title": "Prepare",
+          "steps": [
+            {"kind": "lab", "title": "Three empty servers", "url": "https://labs.ozarland.com/labs/kolla-servers/", "minutes": 10},
+            {"kind": "lab", "title": "Install Kolla Ansible", "url": "https://labs.ozarland.com/labs/kolla-install/", "minutes": 15},
+            {"kind": "lab", "title": "Write the inventory", "url": "https://labs.ozarland.com/labs/kolla-inventory/", "minutes": 15},
+            {"kind": "read", "title": "Inventory, globals, overrides and secrets", "url": "https://academy.ozarland.com/deploy/configuration/inventory-globals-overrides-and-secrets-layout/"},
+            {"kind": "lab", "title": "Choose the settings of the cloud", "url": "https://labs.ozarland.com/labs/kolla-configuration/", "minutes": 15},
+            {
+              "kind": "read",
+              "title": "bootstrap-servers: what it changes on the hosts",
+              "url": "https://academy.ozarland.com/deploy/operations/bootstrap-servers-what-it-changes-and-its-pitfalls/"
+            },
+            {"kind": "lab", "title": "Prepare the servers", "url": "https://labs.ozarland.com/labs/kolla-bootstrap/", "minutes": 10}
+          ]
+        },
+        {
+          "title": "Deploy",
+          "steps": [
+            {"kind": "lab", "title": "The checks say no", "url": "https://labs.ozarland.com/labs/kolla-prechecks/", "minutes": 20},
+            {"kind": "lab", "title": "Deploy the cloud", "url": "https://labs.ozarland.com/labs/kolla-deploy/", "minutes": 20},
+            {"kind": "lab", "title": "Open the cloud", "url": "https://labs.ozarland.com/labs/kolla-open/", "minutes": 25},
+            {"kind": "read", "title": "Checking a deployment after a change", "url": "https://academy.ozarland.com/deploy/operations/checking-a-deployment-after-a-change/"}
+          ]
+        },
+        {
+          "title": "On real machines",
+          "steps": [
+            {"kind": "read", "title": "Quick lab: your own OpenStack on cloud VMs", "url": "https://academy.ozarland.com/lab/"}
+          ]
+        }
+      ],
+      "look": [
+        {"title": "Deployment patterns by topic", "url": "https://academy.ozarland.com/deploy/"},
+        {"title": "Deployment errors", "url": "https://academy.ozarland.com/deploy/deployment-errors/"}
+      ]
+    },
+    {
+      "id": "operate",
+      "name": "Operate",
+      "about": "Run it, change it, every day",
+      "who": "A cloud runs, and you look after it.",
+      "can": "Change a cloud in service without cutting anybody.",
+      "groups": [
+        {
+          "title": "Before you change anything",
+          "steps": [
+            {"kind": "read", "title": "What happens when a command runs", "url": "https://academy.ozarland.com/day2/2026.1/concepts/deployment-execution-flow/"},
+            {"kind": "read", "title": "Predict what a run will do", "url": "https://academy.ozarland.com/day2/2026.1/operations/predict-a-run/"},
+            {"kind": "read", "title": "The checklist before a run", "url": "https://academy.ozarland.com/day2/2026.1/operations/pre-execution-checklist/"}
+          ]
+        },
+        {
+          "title": "Every day",
+          "steps": [
+            {"kind": "lab", "title": "The morning tour", "url": "https://labs.ozarland.com/labs/kolla-morning/", "minutes": 20},
+            {"kind": "lab", "title": "Change one setting of Nova", "url": "https://labs.ozarland.com/labs/kolla-setting/", "minutes": 25},
+            {"kind": "lab", "title": "Who restarts?", "url": "https://labs.ozarland.com/labs/kolla-restarts/", "minutes": 25},
+            {"kind": "lab", "title": "Give the VMs disks of their own", "url": "https://labs.ozarland.com/labs/kolla-cinder/", "minutes": 30},
+            {"kind": "lab", "title": "Update one image", "url": "https://labs.ozarland.com/labs/kolla-image/", "minutes": 20},
+            {"kind": "lab", "title": "Back up the database", "url": "https://labs.ozarland.com/labs/kolla-backup/", "minutes": 20},
+            {"kind": "lab", "title": "The certificate ends in five days", "url": "https://labs.ozarland.com/labs/kolla-certificate/", "minutes": 20},
+            {"kind": "lab", "title": "One more compute", "url": "https://labs.ozarland.com/labs/kolla-add-compute/", "minutes": 25},
+            {"kind": "lab", "title": "One compute less", "url": "https://labs.ozarland.com/labs/kolla-remove-compute/", "minutes": 25}
+          ]
+        },
+        {
+          "title": "Habits that last",
+          "steps": [
+            {"kind": "lab", "title": "See before you change", "url": "https://labs.ozarland.com/labs/kolla-preview/", "minutes": 20},
+            {"kind": "lab", "title": "One server is different", "url": "https://labs.ozarland.com/labs/kolla-one-server/", "minutes": 15},
+            {"kind": "lab", "title": "Go back to the last image", "url": "https://labs.ozarland.com/labs/kolla-go-back/", "minutes": 20},
+            {"kind": "lab", "title": "Take a service away", "url": "https://labs.ozarland.com/labs/kolla-remove-service/", "minutes": 25},
+            {"kind": "lab", "title": "Lock the passwords", "url": "https://labs.ozarland.com/labs/kolla-vault/", "minutes": 15},
+            {"kind": "lab", "title": "Try on one server first", "url": "https://labs.ozarland.com/labs/kolla-first-step/", "minutes": 20},
+            {"kind": "lab", "title": "Change one password", "url": "https://labs.ozarland.com/labs/kolla-one-password/", "minutes": 20}
+          ]
+        },
+        {
+          "title": "The life of the servers",
+          "steps": [
+            {"kind": "lab", "title": "Know your servers", "url": "https://labs.ozarland.com/labs/servers-register/", "minutes": 10},
+            {"kind": "lab", "title": "Change a memory module", "url": "https://labs.ozarland.com/labs/servers-memory/", "minutes": 20},
+            {"kind": "lab", "title": "Install a server again", "url": "https://labs.ozarland.com/labs/servers-reinstall/", "minutes": 30},
+            {"kind": "lab", "title": "The server that does not come back", "url": "https://labs.ozarland.com/labs/servers-replace/", "minutes": 35},
+            {"kind": "lab", "title": "Five years in the racks", "url": "https://labs.ozarland.com/labs/servers-years/", "minutes": 60}
+          ]
+        }
+      ],
+      "look": [
+        {"title": "Kolla-Ansible, release by release", "url": "https://academy.ozarland.com/day2/"},
+        {"title": "Find an operation fast", "url": "https://academy.ozarland.com/day2/2026.1/start/find-it-fast/"}
+      ]
+    },
+    {
+      "id": "repair",
+      "name": "Repair",
+      "about": "Find the cause, then act",
+      "who": "The phone rings.",
+      "can": "Go from a symptom to its cause, and repair without making it worse.",
+      "groups": [
+        {
+          "title": "Method",
+          "steps": [
+            {"kind": "read", "title": "How to read a runbook", "url": "https://github.com/OzarLand/ozarland/blob/main/newcomers/how-to-read-a-runbook.md"},
+            {"kind": "read", "title": "What a VM creation goes through", "url": "https://academy.ozarland.com/runbooks/diagnostics/what-a-vm-creation-traverses-and-tracing-by-request-id/"},
+            {"kind": "read", "title": "Control plane down: what still works", "url": "https://academy.ozarland.com/runbooks/diagnostics/control-plane-down-what-still-works-for-instances/"}
+          ]
+        },
+        {
+          "title": "A deployment fails",
+          "steps": [
+            {"kind": "lab", "title": "Stopped in the middle", "url": "https://labs.ozarland.com/labs/kolla-half/", "minutes": 20},
+            {"kind": "lab", "title": "The change that does not arrive", "url": "https://labs.ozarland.com/labs/kolla-no-effect/", "minutes": 25},
+            {"kind": "lab", "title": "The database is down", "url": "https://labs.ozarland.com/labs/kolla-database/", "minutes": 25},
+            {"kind": "lab", "title": "A week without Jo", "url": "https://labs.ozarland.com/labs/kolla-week/", "minutes": 35}
+          ]
+        },
+        {
+          "title": "On call",
+          "steps": [
+            {"kind": "lab", "title": "A compute host is down", "url": "https://labs.ozarland.com/labs/compute-down/", "minutes": 25},
+            {"kind": "lab", "title": "Every VM of one host is silent", "url": "https://labs.ozarland.com/labs/silent-host/", "minutes": 25},
+            {"kind": "lab", "title": "Restart two services, and cut nobody", "url": "https://labs.ozarland.com/labs/restart-services/", "minutes": 25},
+            {"kind": "lab", "title": "Empty a host before its maintenance", "url": "https://labs.ozarland.com/labs/drain-host/", "minutes": 30},
+            {"kind": "lab", "title": "Every new VM fails", "url": "https://labs.ozarland.com/labs/failed-builds/", "minutes": 25},
+            {"kind": "lab", "title": "A VM that will not go away", "url": "https://labs.ozarland.com/labs/stuck-delete/", "minutes": 20},
+            {"kind": "lab", "title": "New VMs get no address", "url": "https://labs.ozarland.com/labs/no-address/", "minutes": 25},
+            {"kind": "lab", "title": "A new VM refuses your key", "url": "https://labs.ozarland.com/labs/refused-key/", "minutes": 25},
+            {"kind": "lab", "title": "A VM that cannot reach the Internet", "url": "https://labs.ozarland.com/labs/no-internet/", "minutes": 25},
+            {"kind": "lab", "title": "A volume stuck in detaching", "url": "https://labs.ozarland.com/labs/stuck-volume/", "minutes": 30},
+            {"kind": "lab", "title": "The cloud says it is full", "url": "https://labs.ozarland.com/labs/ghost-allocations/", "minutes": 30},
+            {"kind": "lab", "title": "After the storm", "url": "https://labs.ozarland.com/labs/after-the-storm/", "minutes": 45}
+          ]
+        }
+      ],
+      "look": [
+        {"title": "Runbooks by symptom", "url": "https://academy.ozarland.com/runbooks/"},
+        {"title": "One-page memos", "url": "https://academy.ozarland.com/production/"},
+        {"title": "Break and repair on real machines", "url": "https://academy.ozarland.com/lab/exercises/"}
+      ]
+    }
+  ],
+  "advanced": {
+    "id": "advanced",
+    "name": "Advanced",
+    "about": "Choose a subject and go deep",
+    "who": "You deploy, operate and repair a cloud.",
+    "can": "The path ends here, and opens. Take the subject that your platform asks for.",
+    "subjects": [
+      {
+        "title": "The network",
+        "about": "Linux networking, Open vSwitch, OVN, VLANs, MTU, and how to debug them.",
+        "steps": [
+          {"kind": "lab", "title": "The way of a packet", "url": "https://labs.ozarland.com/labs/kolla-packet/", "minutes": 20},
+          {"kind": "lab", "title": "The names do not answer", "url": "https://labs.ozarland.com/labs/kolla-names/", "minutes": 25},
+          {"kind": "lab", "title": "One cable, two networks", "url": "https://labs.ozarland.com/labs/kolla-vlan/", "minutes": 30},
+          {"kind": "lab", "title": "A second cable", "url": "https://labs.ozarland.com/labs/kolla-second-cable/", "minutes": 35},
+          {"kind": "lab", "title": "A VM on the cable", "url": "https://labs.ozarland.com/labs/kolla-cable-vm/", "minutes": 30},
+          {"kind": "lab", "title": "Small packets pass, big ones do not", "url": "https://labs.ozarland.com/labs/kolla-mtu/", "minutes": 30},
+          {"kind": "lab", "title": "The harbour is silent", "url": "https://labs.ozarland.com/labs/kolla-harbour/", "minutes": 35}
+        ],
+        "links": [
+          {"title": "Advanced topics", "url": "https://academy.ozarland.com/advanced/"}
+        ]
+      },
+      {
+        "title": "The storage",
+        "about": "Ceph and storage arrays under Glance, Cinder and Nova.",
+        "steps": [
+          {"kind": "lab", "title": "Three copies of everything", "url": "https://labs.ozarland.com/labs/ceph-look/", "minutes": 20},
+          {"kind": "lab", "title": "Prepare Ceph for OpenStack", "url": "https://labs.ozarland.com/labs/ceph-prepare/", "minutes": 20},
+          {"kind": "lab", "title": "Put the images in Ceph", "url": "https://labs.ozarland.com/labs/ceph-glance/", "minutes": 30},
+          {"kind": "lab", "title": "Volumes that no server owns", "url": "https://labs.ozarland.com/labs/ceph-cinder/", "minutes": 35},
+          {"kind": "lab", "title": "The first disk of a VM, in Ceph", "url": "https://labs.ozarland.com/labs/ceph-nova/", "minutes": 35},
+          {"kind": "lab", "title": "A server dies, the disk stays", "url": "https://labs.ozarland.com/labs/ceph-evacuate/", "minutes": 20},
+          {"kind": "lab", "title": "Replace a dead disk", "url": "https://labs.ozarland.com/labs/ceph-disk/", "minutes": 25},
+          {"kind": "lab", "title": "Stop a storage server, and move nothing", "url": "https://labs.ozarland.com/labs/ceph-maintenance/", "minutes": 20},
+          {"kind": "lab", "title": "The storage is full", "url": "https://labs.ozarland.com/labs/ceph-full/", "minutes": 25},
+          {"kind": "lab", "title": "Connect a storage array", "url": "https://labs.ozarland.com/labs/array-connect/", "minutes": 35},
+          {"kind": "lab", "title": "A disk for the system, a disk for the data", "url": "https://labs.ozarland.com/labs/array-types/", "minutes": 20},
+          {"kind": "lab", "title": "Two ways to the same disk", "url": "https://labs.ozarland.com/labs/array-controller/", "minutes": 30},
+          {"kind": "lab", "title": "No new VM, and nobody knows why", "url": "https://labs.ozarland.com/labs/storage-silent/", "minutes": 30}
+        ],
+        "links": [
+          {"title": "Storage patterns", "url": "https://academy.ozarland.com/deploy/storage/"}
+        ]
+      },
+      {
+        "title": "Under the cloud",
+        "about": "Clocks, bonds, huge pages: the servers themselves.",
+        "steps": [
+          {"kind": "lab", "title": "Same rack, different jobs", "url": "https://labs.ozarland.com/labs/system-roles/", "minutes": 15},
+          {"kind": "lab", "title": "Three servers, two times", "url": "https://labs.ozarland.com/labs/system-clock/", "minutes": 15},
+          {"kind": "lab", "title": "Pull the cable, and nothing stops", "url": "https://labs.ozarland.com/labs/system-bond/", "minutes": 30},
+          {"kind": "lab", "title": "Three networks on one bond", "url": "https://labs.ozarland.com/labs/system-vlans/", "minutes": 40},
+          {"kind": "lab", "title": "Nine thousand bytes, everywhere or nowhere", "url": "https://labs.ozarland.com/labs/system-mtu/", "minutes": 25},
+          {"kind": "lab", "title": "Memory set aside for the big VMs", "url": "https://labs.ozarland.com/labs/system-hugepages/", "minutes": 25},
+          {"kind": "lab", "title": "The server that nobody can reach", "url": "https://labs.ozarland.com/labs/system-cut-off/", "minutes": 30}
+        ],
+        "links": []
+      },
+      {
+        "title": "High availability",
+        "about": "Three control servers, and what happens when one dies.",
+        "steps": [
+          {"kind": "lab", "title": "Three control servers", "url": "https://labs.ozarland.com/labs/control-three/", "minutes": 25},
+          {"kind": "lab", "title": "One control server at a time", "url": "https://labs.ozarland.com/labs/control-maintenance/", "minutes": 30},
+          {"kind": "lab", "title": "A control server is dead", "url": "https://labs.ozarland.com/labs/control-replace/", "minutes": 40},
+          {"kind": "lab", "title": "The night without power", "url": "https://labs.ozarland.com/labs/control-blackout/", "minutes": 25}
+        ],
+        "links": [
+          {"title": "Replace a controller", "url": "https://academy.ozarland.com/deploy/operations/replacing-a-failed-controller/"}
+        ]
+      },
+      {
+        "title": "Live migration",
+        "about": "What moves, the memory algorithms, and how to choose.",
+        "links": [
+          {"title": "Live migration", "url": "https://academy.ozarland.com/advanced/live-migration/choosing/"}
+        ]
+      },
+      {
+        "title": "OpenStack on OKD",
+        "about": "The same cloud, run by Kubernetes operators.",
+        "links": [
+          {"title": "OKD OpenStack lab", "url": "https://academy.ozarland.com/okd/"}
+        ]
+      },
+      {
+        "title": "AI on OpenStack",
+        "about": "Models, GPUs and serving, from zero, in five steps.",
+        "links": [
+          {"title": "OzarLand AI", "url": "https://ai.ozarland.com/"}
+        ]
+      },
+      {
+        "title": "Assistants for operators",
+        "about": "Nine skills that make Claude follow an operator's method.",
+        "links": [
+          {"title": "Operator skills", "url": "https://academy.ozarland.com/skills/"}
+        ]
+      },
+      {
+        "title": "Keep control for years",
+        "about": "The book: people, decisions, upgrades and debt.",
+        "links": [
+          {"title": "OpenStack, the Day After Tomorrow", "url": "https://book.ozarland.com/"}
+        ]
+      }
+    ]
+  },
+  "places": {
+    "https://academy.ozarland.com/village/": "understand",
+    "https://academy.ozarland.com/lab/exercises/": "repair",
+    "https://academy.ozarland.com/lab/": "deploy",
+    "https://academy.ozarland.com/deploy/": "deploy",
+    "https://academy.ozarland.com/day2/": "operate",
+    "https://academy.ozarland.com/runbooks/": "repair",
+    "https://academy.ozarland.com/production/": "repair",
+    "https://academy.ozarland.com/okd/": "advanced",
+    "https://academy.ozarland.com/advanced/": "advanced",
+    "https://academy.ozarland.com/skills/": "advanced",
+    "https://ai.ozarland.com/": "advanced",
+    "https://book.ozarland.com/": "advanced"
+  }
+}
