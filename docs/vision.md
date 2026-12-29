@@ -5,7 +5,7 @@
 > **OzarLand is a community-driven space for OpenStack operators to share knowledge, solve operational challenges,
 > and make OpenStack operations better together.**
 
-*OzarLand: a shared land for better OpenStack operations.*
+*OzarLand: learn, share and operate OpenStack together.*
 
 OzarLand exists so that the people who run OpenStack platforms can learn from each other. It collects what
 operators know from experience: how they deploy, what breaks, how they diagnose it, how they fix it, how they
@@ -13,7 +13,7 @@ upgrade, and what they would do differently next time.
 
 ## What the name means
 
-OzarLand is a shared land for open source, where OpenStack operators help each other learn, troubleshoot and improve
+OzarLand is a shared space for open source, where OpenStack operators help each other learn, troubleshoot and improve
 operations.
 
 | | |

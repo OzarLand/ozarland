@@ -8,13 +8,12 @@
 <link rel="canonical" href="https://ozarland.com/legal/">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <style>
-  :root { color-scheme: light dark; --canvas: #fbf4e4; --surface: #fffdf8; --text: #152a50; --muted: #4e5a6d; --link: #0f62a6; --border: #c4904f; --focus: #f0b440;
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; }
-  @media (prefers-color-scheme: dark) { :root { --canvas: #11151a; --surface: #1c2433; --text: #f3e3c3; --muted: #b2bdca; --link: #74b7ee; --border: #8b7355; } }
+  @font-face { font-family: Archivo; src: url("/assets/fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+  :root { color-scheme: dark; --canvas: #04101e; --surface: #0a2036; --text: #e6f3fc; --muted: #a3bdd0; --link: #7fdcff; --border: #22425f; --focus: #e6f3fc; }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--canvas); color: var(--text); font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  body { margin: 0; background: var(--canvas); color: var(--text); font: 1.0625rem/1.55 Archivo, system-ui, sans-serif; }
   main { max-width: 44rem; margin: 3rem auto 4rem; padding: 0 1rem; }
-  h1, h2 { font-family: var(--serif); line-height: 1.2; }
+  h1, h2 { font-stretch: 112%; font-weight: 600; line-height: 1.15; }
   h1 { font-size: 2.2rem; margin: 0 0 0.5rem; }
   h2 { font-size: 1.35rem; margin: 2rem 0 0.5rem; }
   a { color: var(--link); text-underline-offset: 0.15em; }

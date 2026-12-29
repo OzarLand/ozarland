@@ -5,7 +5,7 @@ point. Adapt it to the repository; do not apply it mechanically. Detail belongs 
 
 ## The tagline
 
-**OzarLand: a shared land for better OpenStack operations.**
+**OzarLand: learn, share and operate OpenStack together.**
 
 Use it as written. Its longer form, for the hub and the [mission](../vision.md): *OzarLand is a community-driven space
 for OpenStack operators to share knowledge, solve operational challenges, and make OpenStack operations better
@@ -17,7 +17,7 @@ together.*
 |---|---|
 | 🔙 Back-link | `[← OzarLand home](https://github.com/OzarLand/ozarland)` on the first line, in every repository but the hub |
 | 🏷️ Header | Centred: emoji and repository name as the title, one bold sentence on what it holds, then badges and a line of anchor links |
-| 🧭 Introduction | Two or three sentences: what the repository is for, then `Part of [OzarLand](https://github.com/OzarLand/ozarland): *a shared land for better OpenStack operations.*` |
+| 🧭 Introduction | Two or three sentences: what the repository is for, then `Part of [OzarLand](https://github.com/OzarLand/ozarland): *learn, share and operate OpenStack together.*` |
 | 🗂️ Content | Scope, how content is organised, the index, how much each page was checked, as the repository needs |
 | 🤝 Contributing | How to ask, share, confirm and add, with links to the issue forms and to `CONTRIBUTING.md` |
 | 🌍 Part of OzarLand | The shared closing block below, identical everywhere except the "you are here" marker |
@@ -41,7 +41,7 @@ Copy it before the License section, and mark the current repository with **(you 
 ```markdown
 ## 🌍 Part of OzarLand
 
-**OzarLand: a shared land for better OpenStack operations.** It started as a personal initiative by Soufian Zaouam
+**OzarLand: learn, share and operate OpenStack together.** It started as a personal initiative by Soufian Zaouam
 to share practical OpenStack operational knowledge, and it is meant to grow into a space where operators exchange
 experience, document solutions and help each other run more reliable platforms. It is open to everyone: your
 knowledge, questions and corrections are welcome.

@@ -8,7 +8,7 @@
 
 <!-- Two or three sentences: what this repository is for, and the operational problems it helps with. -->
 
-Part of [OzarLand](https://github.com/OzarLand/ozarland): *a shared land for better OpenStack operations.* No imposed
+Part of [OzarLand](https://github.com/OzarLand/ozarland): *learn, share and operate OpenStack together.* No imposed
 tools, no single way of operating OpenStack.
 
 ## Scope
@@ -56,7 +56,7 @@ destructive commands; say where your solution was observed. Full guide: [CONTRIB
 
 ## 🌍 Part of OzarLand
 
-**OzarLand: a shared land for better OpenStack operations.** It started as a personal initiative by Soufian Zaouam
+**OzarLand: learn, share and operate OpenStack together.** It started as a personal initiative by Soufian Zaouam
 to share practical OpenStack operational knowledge, and it is meant to grow into a space where operators exchange
 experience, document solutions and help each other run more reliable platforms. It is open to everyone: your
 knowledge, questions and corrections are welcome.
