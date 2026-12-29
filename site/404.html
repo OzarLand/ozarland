@@ -7,10 +7,11 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <style>
-  :root { color-scheme: light dark; --canvas: #fbf4e4; --text: #152a50; --link: #0f62a6; }
-  @media (prefers-color-scheme: dark) { :root { --canvas: #11151a; --text: #f3e3c3; --link: #74b7ee; } }
-  body { margin: 0; background: var(--canvas); color: var(--text); font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  @font-face { font-family: Archivo; src: url("/assets/fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+  :root { color-scheme: dark; --canvas: #04101e; --text: #e6f3fc; --link: #7fdcff; }
+  body { margin: 0; background: var(--canvas); color: var(--text); font: 1.0625rem/1.55 Archivo, system-ui, sans-serif; }
   main { max-width: 36rem; margin: 4rem auto; padding: 0 1rem; }
+  h1 { font-stretch: 112%; font-weight: 600; font-size: 2.5rem; line-height: 1.1; }
   a { color: var(--link); }
 </style>
 </head>

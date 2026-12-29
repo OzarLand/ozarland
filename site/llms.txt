@@ -20,7 +20,7 @@ the page).
 - [OKD OpenStack lab](https://academy.ozarland.com/okd/): OpenStack run by Kubernetes operators on OKD, for operators who know Kolla-Ansible
 - [Advanced topics](https://academy.ozarland.com/advanced/): compute and network virtualization, live migration, Open vSwitch and OVN
 - [Operator skills](https://academy.ozarland.com/skills/): Agent Skills that make Claude follow a senior OpenStack operator's method
-- [LUMO's village](https://academy.ozarland.com/village/): the basic concepts of OpenStack, told as a story
+- [Cloud basics](https://academy.ozarland.com/village/): the basic concepts of OpenStack, and why each piece of a cloud exists
 
 ## OzarLand AI
 

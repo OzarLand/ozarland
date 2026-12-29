@@ -146,6 +146,22 @@ def repo_blocks(name, folders):
     }
 
 
+def home_block(t, n):
+    """The three statuses with their counts, for the section on trust of the home page."""
+    meanings = (
+        ("draft", "Not yet run by anyone other than its author."),
+        ("lab-verified", "Run on a lab by someone other than its author."),
+        ("validated", "Confirmed by a human operator on a real platform."),
+    )
+    lines = [f"    <p>{n} runbooks and deployment patterns today."
+             f"{'' if t['validated'] else ' None is validated yet: you could be the first to confirm one.'}</p>",
+             '    <ul class="statuses">']
+    for status, meaning in meanings:
+        css = "" if t[status] else ' class="none"'
+        lines.append(f'      <li{css}><strong class="count">{t[status]}</strong><code>{status}</code>{meaning}</li>')
+    return "\n".join(lines + ["    </ul>"])
+
+
 def hub_blocks(counts):
     t = Counter()
     for folders in counts.values():
@@ -164,10 +180,7 @@ def hub_blocks(counts):
         },
         # The home page (site/index.html) states the same counts in its section on trust.
         "site/index.html": {
-            "home": (f"    <p class=\"intro counts\"><strong>Today:</strong> {n} runbooks and deployment patterns. "
-                     f"<strong>{t['lab-verified']}</strong> lab-verified, <strong>{t['draft']}</strong> draft, "
-                     f"<strong>{t['validated']}</strong> validated by a human operator"
-                     f"{' so far' if not t['validated'] else ''}.</p>"),
+            "home": home_block(t, n),
         },
         "docs/knowledge-lifecycle.md": {
             "summary": (f"Today (counted from each page's `status:` field by `tools/status_blocks.py`): "

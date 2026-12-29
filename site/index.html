@@ -3,19 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OzarLand · A shared land for better OpenStack operations</title>
-<meta name="description" content="OpenStack runbooks by symptom, a disposable lab, deployment patterns and production memos, shared by an operator and open to every operator. Free, Apache-2.0.">
+<title>OzarLand · Learn, share and operate OpenStack together</title>
+<meta name="description" content="OpenStack runbooks by symptom, labs in your browser, deployment patterns and Day-2 studies, shared by an operator and open to every operator. Free, Apache-2.0.">
 <link rel="canonical" href="https://ozarland.com/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#04101e">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OzarLand">
-<meta property="og:title" content="OzarLand · A shared land for better OpenStack operations">
-<meta property="og:description" content="OpenStack runbooks by symptom, a disposable lab, deployment patterns and production memos, shared by an operator and open to every operator.">
+<meta property="og:title" content="OzarLand · Learn, share and operate OpenStack together">
+<meta property="og:description" content="OpenStack runbooks by symptom, labs in your browser, deployment patterns and Day-2 studies, shared by an operator and open to every operator.">
 <meta property="og:url" content="https://ozarland.com/">
-<meta property="og:image" content="https://ozarland.com/assets/home/social.jpg">
+<meta property="og:image" content="https://ozarland.com/assets/img/social.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="LUMO stands beside an open blank book on a wooden lectern in a bright archive library, with an island, sea and sky beyond the arches.">
+<meta property="og:image:alt" content="OzarLand. Learn. Share. Operate OpenStack together. Behind the words, a dark data centre aisle between two rows of racks.">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -81,204 +83,142 @@
 }
 </script>
 <style>
-  /* The Great Book of the island (docs/brand/home/art-direction-home.md): the page is an old book kept in the archive
-     library. Palette of OzarLand Academy (brand/academy/tokens/palette.css of ozarland-academy), system fonts only. */
+  /* Visual identity: docs/brand/README.md. One dark theme; red is for incidents only. */
+  @font-face { font-family: Archivo; src: url("assets/fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+  @font-face { font-family: "IBM Plex Mono"; src: url("assets/fonts/plex-mono.woff2") format("woff2"); font-display: swap; }
   :root {
-    color-scheme: light dark;
-    --canvas: #fbf4e4; --surface: #fffdf8; --raised: #f3e3c3; --text: #152a50; --muted: #4e5a6d;
-    --link: #0f62a6; --primary: #1f3a6b; --primary-text: #ffffff; --border: #c4904f; --leather: #6b4220;
-    --focus: #f0b440; --keyline: #152a50; --header: #152a50; --header-text: #fbf4e4;
-    --village: #5b7f2a; --lab: #1e9fb5; --deploy: #2f6fd0; --day2: #c4904f; --runbooks: #2c7a43; --production: #b55a3a; --okd: #1f3a6b; --skills: #6e5a9e; --book: #6b4220; --ai: #0f766e;
-    --tile: url("assets/home/parchment-tile.webp");
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --canvas: #11151a; --surface: #1c2433; --raised: #202b3a; --text: #f3e3c3; --muted: #b2bdca;
-      --link: #74b7ee; --primary: #f0b440; --primary-text: #11151a; --border: #8b7355; --leather: #d9a865;
-      --keyline: #f3e3c3; --header: #142038; --header-text: #fbf4e4;
-      --village: #a6c96a; --lab: #4cc3d6; --deploy: #8fb0e6; --day2: #d9a865; --runbooks: #70c78a; --production: #e0825f; --okd: #a9bde6; --skills: #c3b2e6; --book: #d9a865; --ai: #5fd0c4;
-      --tile: none;
-    }
+    color-scheme: dark;
+    --night: #04101e; --panel: #0a2036; --deep: #020913; --line: #22425f; --text: #e6f3fc; --muted: #a3bdd0;
+    --cyan: #7fdcff; --alert: #ff8a7d; --alert-bg: #1d0b12; --alert-line: #6b2a30; --alert-muted: #e3b9b6;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
-  body {
-    margin: 0; background: var(--canvas) var(--tile); color: var(--text);
-    font: 1rem/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  }
-  a { color: var(--link); text-underline-offset: 0.15em; }
-  :is(a, button):focus-visible { outline: 2px solid var(--focus); outline-offset: 0; box-shadow: 0 0 0 4px var(--keyline); }
-  img { max-width: 100%; height: auto; }
-  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1rem; }
-  /* Skip link: the first stop of the keyboard, visible when focused. */
-  .skip { position: absolute; left: 0.5rem; top: -4rem; z-index: 10; padding: 0.6rem 1rem; background: var(--surface); color: var(--text); border: 2px solid var(--focus); border-radius: 0.4rem; font-weight: 650; }
+  body { margin: 0; background: var(--night); color: var(--text); font: 1.0625rem/1.55 Archivo, system-ui, sans-serif; overflow-x: clip; }
+  a { color: var(--cyan); text-underline-offset: 0.2em; }
+  a:hover { color: var(--text); }
+  a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+  img { display: block; max-width: 100%; }
+  h1, h2, .brand, .name, .count { font-stretch: 112%; font-weight: 600; text-wrap: balance; margin: 0; }
+  h1 { font-size: clamp(2.5rem, 4.4vw, 3.75rem); line-height: 1.05; max-width: 15em; }
+  h2 { font-size: clamp(1.875rem, 2.8vw, 2.375rem); line-height: 1.1; }
+  p { margin: 0; }
+  ul, ol { list-style: none; margin: 0; padding: 0; }
+  .wrap { width: 100%; max-width: 75rem; margin: 0 auto; padding-inline: 1.5rem; }
+  .band { padding-block: clamp(3.5rem, 6.5vw, 6rem); }
+  .skip { position: absolute; left: 0.5rem; top: -5rem; z-index: 10; padding: 0.7rem 1rem; background: var(--cyan); color: var(--night); font-weight: 600; }
   .skip:focus { top: 0.5rem; }
   main:focus { outline: none; }
-  h1, h2, h3, .tagline { font-family: var(--serif); }
 
-  /* Cover: the leather binding, with a brass edge. */
-  header.top, footer { background: var(--header) url("assets/home/leather-tile.webp"); color: var(--header-text); }
-  header.top { border-bottom: 3px solid var(--border); }
-  header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.5rem; }
-  header.top a { color: var(--header-text); text-decoration: none; font-weight: 700; display: inline-flex; gap: 0.5rem; align-items: center; }
-  header.top .wrap > a { font-family: var(--serif); font-size: 1.2rem; letter-spacing: 0.01em; }
-  header.top nav a { font-weight: 500; margin-left: 1rem; min-height: 44px; }
-  header.top nav a:hover { text-decoration: underline; }
-  header.top img { width: 1.6rem; height: 1.6rem; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { max-width: 87rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 2rem; min-height: 4.25rem; }
+  .brand { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 3rem; font-size: 1.25rem; color: var(--text); text-decoration: none; }
+  .top nav { display: flex; flex-wrap: wrap; column-gap: 1.75rem; font-size: 1rem; }
+  .top nav a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--text); text-decoration: none; font-weight: 500; }
+  .top nav a:hover { color: var(--cyan); }
 
-  /* Title page. */
-  .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 2rem; align-items: center; padding: 2.5rem 0 1rem; }
-  .plate { position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: 0.5rem; padding: 1.6rem 1.7rem; box-shadow: 0 0.4rem 1.2rem rgb(21 42 80 / 12%); }
-  /* Brass and vine corners of a page (decorative). */
-  .ornate::before, .ornate::after { content: ""; position: absolute; width: 3.6rem; height: 3.6rem; background: url("assets/home/corner.webp") 0 0 / contain no-repeat; pointer-events: none; }
-  .ornate::before { top: 0.3rem; left: 0.3rem; }
-  .ornate::after { bottom: 0.3rem; right: 0.3rem; transform: rotate(180deg); }
-  .hero .plate { padding: 2.4rem 2rem 2rem 2.6rem; }
-  h1 { font-size: 3rem; line-height: 1.1; margin: 0 0 0.4rem; letter-spacing: 0.005em; }
-  .tagline { font-size: 1.25rem; font-weight: 600; font-style: italic; margin: 0 0 0.8rem; color: var(--leather); }
-  .lead { color: var(--muted); margin: 0 0 1.2rem; }
-  .art img, .scene img { display: block; width: 100%; height: auto; border-radius: 0.5rem; border: 1px solid var(--border); box-shadow: 0 0.4rem 1.2rem rgb(21 42 80 / 14%); }
-  .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0; }
-  .cta { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1rem; border-radius: 0.4rem; font-weight: 650; text-decoration: none; border: 1px solid var(--border); color: var(--text); background: var(--surface); }
-  .cta.primary { background: var(--primary); border-color: var(--primary); color: var(--primary-text); }
-  .shortcut { margin: 1rem 0 0; font-size: 0.95rem; color: var(--muted); }
+  /* A picture that fills its section, darker where the words are. */
+  .scene { position: relative; display: flex; align-items: flex-end; }
+  .scene > picture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .scene::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, #04101e 4%, #04101ee0 38%, #04101e00 80%); }
+  .scene > .wrap { position: relative; z-index: 2; padding-block: 11rem 3.5rem; }
+  .hero { min-height: 41rem; }
+  .hero img { object-position: 50% 40%; }
+  .scene p { margin: 1.1rem 0 1.6rem; max-width: 36em; }
+  .hero p { font-size: 1.2rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .button { display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.4rem; border: 1px solid var(--cyan); border-radius: 4px; background: var(--night); color: var(--text); font-weight: 600; text-decoration: none; }
+  .button.first { background: var(--cyan); color: var(--night); }
+  .button:hover { background: var(--text); border-color: var(--text); color: var(--night); }
 
-  /* Chapters of the book. */
-  main > section { padding-bottom: 0.5rem; }
-  main > section + section::before { content: ""; display: block; height: 2.2rem; margin: 2.2rem 0 0.4rem; background: url("assets/home/divider.webp") center / min(100%, 44rem) auto no-repeat; }
-  h2 { font-size: 2rem; line-height: 1.25; margin: 0.6rem 0 0.6rem; }
-  .intro { max-width: 65ch; margin-top: 0; }
-  .counts { color: var(--muted); }
-  /* Illuminated initial: an empty painted frame behind the first letter, which stays real text. */
-  .dropcap::first-letter { float: left; font-family: var(--serif); font-size: 2.1rem; line-height: 1; font-weight: 700; padding: 0.7rem 0.85rem; margin: 0.2rem 0.12rem 0 0; background: url("assets/home/dropcap-frame.webp") center / contain no-repeat; }
-  .spread { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.6rem; align-items: start; margin-top: 1.2rem; }
-  .scene { margin: 0; }
+  .incident { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1fr); background: var(--alert-bg); }
+  .incident > img { width: 100%; height: 100%; min-height: 15rem; object-fit: cover; object-position: 62% 50%; }
+  .incident > div { max-width: 54rem; padding: clamp(2.5rem, 4.5vw, 4rem) clamp(1.5rem, 4vw, 3.5rem); }
+  .incident p { margin: 0.6rem 0 1.4rem; color: var(--alert-muted); }
+  .incident li { position: relative; padding: 0.9rem 0; border-top: 1px solid var(--alert-line); }
+  .incident li a { display: block; color: var(--text); font-weight: 600; font-size: 1.125rem; text-decoration: none; }
+  .incident li a::after { content: ""; position: absolute; inset: 0; }
+  .incident li a:hover { text-decoration: underline; }
+  .incident li span { color: var(--alert-muted); font-size: 1rem; }
+  .incident .all { display: inline-block; padding-block: 0.8rem; color: var(--alert); font-weight: 600; }
 
-  .trail { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.7rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .stop { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 0.4rem; padding: 0.7rem 0.9rem; }
-  .stop p { margin: 0.2rem 0; }
-  .stop p:last-child { font-size: 0.95rem; }
-  .step { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
-  .stop .name { display: flex; gap: 0.5rem; align-items: center; font-weight: 700; font-size: 1.08rem; font-family: var(--serif); }
-  .stop img { width: 1.6rem; height: 1.6rem; flex: none; }
-  @media (prefers-color-scheme: dark) { .stop img, .card h3 img { background: #f3e3c3; border-radius: 50%; padding: 2px; } }
-  /* A ribbon bookmark hangs from the page of the chapters (decorative). */
-  .chapters { position: sticky; top: 1rem; }
-  .chapters::after { content: ""; position: absolute; top: -0.9rem; right: 1.5rem; width: 1.3rem; height: 4.2rem; background: url("assets/home/ribbon-bookmark.webp") center top / contain no-repeat; pointer-events: none; }
+  .ways { margin-top: 1.8rem; }
+  .ways li { position: relative; display: grid; grid-template-columns: 12.5rem minmax(0, 1fr) 18.5rem; align-items: baseline; gap: 0.25rem 2rem; padding: 1.35rem 0; border-top: 1px solid var(--line); }
+  .ways .name { font-size: 2.1rem; line-height: 1.1; color: var(--text); text-decoration: none; }
+  .ways .name::after { content: ""; position: absolute; inset: 0; }
+  .ways li:hover .name { color: var(--cyan); }
+  .ways small { font-size: 1rem; color: var(--cyan); }
 
-  .cards { display: grid; gap: 0.7rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 0.4rem; padding: 0.9rem 1rem; }
-  .card h3 { margin: 0 0 0.3rem; font-size: 1.2rem; display: flex; gap: 0.5rem; align-items: center; }
-  .card h3 img { width: 1.6rem; height: 1.6rem; }
-  .card p { margin: 0.3rem 0; }
-  /* A link alone on its line is a touch target: at least 24 px high, 44 px on a phone. */
-  .card p:last-child a, .work strong a, .stop .name a, .incidents a { display: inline-block; padding-block: 0.3rem; }
+  .community { min-height: 37rem; background: #000; }
+  .community h2 { font-size: clamp(1.875rem, 3.2vw, 2.75rem); line-height: 1.08; max-width: 17em; }
 
-  .about .plate p { margin: 0 0 0.8rem; }
-  .about .plate p:last-child { margin-bottom: 0; }
-  .about .role { font-weight: 650; font-family: var(--serif); font-size: 1.15rem; }
-  .about .links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
-  .about .plate { padding: 2rem 1.8rem 1.8rem 2.2rem; }
-  .works-title { font-size: 1.3rem; margin: 1.6rem 0 0.7rem; }
-  .work { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
-  .work li { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent, var(--border)); border-radius: 0.4rem; padding: 0.7rem 0.9rem; }
-  .work strong { display: block; font-family: var(--serif); font-size: 1.05rem; }
-  .work span { color: var(--muted); font-size: 0.95rem; }
+  .trust { background: var(--panel); }
+  .trust p { margin-top: 0.7rem; max-width: 62ch; color: var(--muted); }
+  .statuses { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem 2.5rem; margin: 2rem 0; }
+  .statuses li { border-top: 3px solid var(--cyan); padding-top: 0.9rem; color: var(--muted); }
+  .statuses .none { border-color: var(--line); }
+  .count { display: block; font-size: 2.75rem; line-height: 1; color: var(--text); }
+  .statuses code { display: block; margin: 0.5rem 0 0.25rem; font: 1.05rem "IBM Plex Mono", ui-monospace, monospace; color: var(--cyan); }
 
-  /* Frequent incidents: the words of the error, each leading to its runbook. */
-  .incidents { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: 0.5rem 1rem; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); }
-  .incidents li { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--runbooks); border-radius: 0.4rem; padding: 0.35rem 0.9rem; }
-  .incidents a { font-weight: 600; }
-  .incidents span { display: block; color: var(--muted); font-size: 0.92rem; }
+  .about .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 1.25rem 4rem; }
+  .about p + p { margin-top: 0.9rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+  .links a { display: inline-block; padding-block: 0.6rem; }
 
-  /* Three wax seals: the status is written, the seal only accompanies it. */
-  .seals { list-style: none; margin: 1.2rem 0 1rem; padding: 0; display: grid; gap: 0.7rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .seals li { display: flex; gap: 0.9rem; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: 0.4rem; padding: 0.9rem 1rem; }
-  .seals img { width: 4.5rem; height: 4.5rem; flex: none; object-fit: contain; }
-  .seals strong { display: block; font-family: var(--serif); font-size: 1.15rem; }
-  .seals span { color: var(--muted); font-size: 0.95rem; }
+  footer { background: var(--deep); color: var(--muted); font-size: 0.95rem; }
+  footer .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.25rem 5rem; padding-block: 2.25rem 2.75rem; }
+  footer p { max-width: 68ch; }
+  footer p + p { margin-top: 0.6rem; }
 
-  /* Colophon: the closed book on its shelf, then the back cover. */
-  .colophon { margin-top: 3rem; border-top: 3px solid var(--border); line-height: 0; }
-  .colophon img { display: block; width: 100%; height: clamp(7rem, 16vw, 15rem); object-fit: cover; }
-  footer { padding: 1.5rem 0 2rem; border-top: 3px solid var(--border); font-size: 0.9rem; }
-  footer a { color: var(--header-text); }
-  footer p { max-width: 52rem; }
-
-  @media (max-width: 52rem) {
-    .hero, .spread { grid-template-columns: minmax(0, 1fr); }
-    .hero { padding-top: 1.5rem; gap: 1.2rem; }
-    h1 { font-size: 2.25rem; }
-    h2 { font-size: 1.6rem; }
-    .hero .plate, .about .plate { padding: 1.6rem 1.2rem 1.4rem 1.4rem; }
-    .ornate::before, .ornate::after { width: 2.6rem; height: 2.6rem; }
-    .ornate::after { display: none; }
-    .chapters { position: relative; top: auto; order: -1; }
-    .chapters::after { right: 0.8rem; width: 1rem; height: 3.2rem; top: -0.7rem; }
-    .seals { grid-template-columns: minmax(0, 1fr); }
-    .seals img { width: 3.5rem; height: 3.5rem; }
-    header.top .wrap { flex-wrap: wrap; row-gap: 0; padding-top: 0.6rem; }
-    header.top nav { display: flex; flex-wrap: wrap; column-gap: 0.7rem; }
-    header.top nav a { margin-left: 0; font-size: 0.85rem; min-height: 2.4rem; }
-    .card p:last-child a, .work strong a, .stop .name a, .incidents a { padding-block: 0.65rem; }
+  @media (max-width: 60rem) { .ways li { grid-template-columns: 9.5rem minmax(0, 1fr); } .ways small { grid-column: 2; } .ways .name { font-size: 1.75rem; } }
+  @media (max-width: 46rem) {
+    .incident, .about .wrap, .statuses, footer .wrap, .ways li { grid-template-columns: minmax(0, 1fr); }
+    .incident > img { height: 15rem; }
+    .ways small { grid-column: auto; }
+    .hero { min-height: 38rem; } .hero p { font-size: 1.125rem; }
   }
-  @media (max-width: 34rem) {
-    .trail, .cards { grid-template-columns: minmax(0, 1fr); }
-    .dropcap::first-letter { font-size: 1.7rem; padding: 0.6rem 0.75rem; }
-  }
-  @media (prefers-color-scheme: dark) {
-    /* The painted scenes are bright: a little dimmer on the dark canvas. The divider is drawn for parchment. */
-    .art img, .scene img, .colophon img { filter: brightness(0.88); }
-    main > section + section::before { filter: brightness(2.2); }
-  }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 <header class="top">
   <div class="wrap">
-    <a href="./" aria-label="OzarLand home"><img src="assets/favicon.svg" alt="" width="26" height="26">OzarLand</a>
+    <a class="brand" href="./" aria-label="OzarLand home"><img src="assets/favicon.svg" alt="" width="30" height="30">OzarLand</a>
     <nav aria-label="Main">
       <a href="https://academy.ozarland.com/">Academy</a>
       <a href="https://academy.ozarland.com/runbooks/">Runbooks</a>
+      <a href="https://labs.ozarland.com/">Labs</a>
       <a href="https://ai.ozarland.com/">AI</a>
-      <a href="https://github.com/OzarLand/ozarland/discussions">Discussions</a>
-      <a href="https://github.com/OzarLand/ozarland/blob/main/newcomers/first-contribution.md">Contribute</a>
-      <a href="#about">About</a>
+      <a href="https://book.ozarland.com/">Book</a>
+      <a href="#community">Community</a>
       <a href="https://github.com/OzarLand">GitHub</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap" id="main" tabindex="-1">
-  <section class="hero" aria-labelledby="title">
-    <div class="plate ornate">
-      <h1 id="title">OzarLand</h1>
-      <p class="tagline">A shared land for better OpenStack operations.</p>
-      <p class="lead">OzarLand is a free, Apache-2.0 space where OpenStack operators share what they learn running it:
-      a learning path, runbooks by symptom and first-hand experience.</p>
-      <p class="actions">
-        <a class="cta primary" href="https://academy.ozarland.com/">Start learning</a>
-        <a class="cta" href="https://github.com/OzarLand/ozarland/discussions">Ask a question</a>
-      </p>
-      <p class="shortcut">In an incident? <a href="https://academy.ozarland.com/runbooks/#-start-from-what-you-see">Start from
-      the symptom</a>.</p>
-    </div>
-    <div class="art">
-      <picture>
-        <source media="(max-width: 52rem)" srcset="assets/home/hero-great-book-mobile.webp" width="800" height="800">
-        <img src="assets/home/hero-great-book.webp" width="1280" height="800" fetchpriority="high"
-             alt="LUMO stands beside an open blank book on a wooden lectern in a bright archive library, with an island, sea and sky beyond the arches.">
-      </picture>
+<main id="main" tabindex="-1">
+  <section class="scene hero" aria-labelledby="title">
+    <picture>
+      <source media="(max-width: 46rem)" srcset="assets/img/aisle-narrow.webp" width="740" height="900">
+      <img src="assets/img/aisle.webp" width="1600" height="900" fetchpriority="high" alt="A dark data centre aisle between two rows of racks, their blue cables lit by thin lines of light.">
+    </picture>
+    <div class="wrap">
+      <h1 id="title">OpenStack is powerful. No one should have to operate it alone.</h1>
+      <p>OzarLand is a free, Apache-2.0 space where OpenStack operators share what they learn running it: a learning
+      path, runbooks by symptom, and labs you are allowed to break.</p>
+      <div class="actions">
+        <a class="button first" href="https://academy.ozarland.com/">Start learning</a>
+        <a class="button" href="https://labs.ozarland.com/">Open a lab</a>
+      </div>
     </div>
   </section>
 
-  <section aria-labelledby="incident">
-    <h2 id="incident">An OpenStack incident right now?</h2>
-    <p class="intro">Start from what you see: read-only checks first, and what not to do.</p>
-    <ul class="incidents">
+  <section class="incident" aria-labelledby="incident">
+    <img src="assets/img/alert.webp" width="1040" height="900" loading="lazy" alt="The same aisle during an incident: four racks lit in red.">
+    <div>
+    <h2 id="incident">An incident right now?</h2>
+    <p>Start from what you see: read-only checks first, and what not to do.</p>
+    <ul>
       <li><a href="https://academy.ozarland.com/runbooks/recovery/compute-host-failure-fence-before-evacuate/">A compute host is unreachable, its instances are down</a><span>Fence before you evacuate</span></li>
       <li><a href="https://academy.ozarland.com/runbooks/recovery/nova-compute-down-instances-still-running/">nova-compute is down, the instances still run</a><span>What still works, and what to check first</span></li>
       <li><a href="https://academy.ozarland.com/runbooks/recovery/rabbitmq-partition-or-alarm-rpc-timeouts/">MessagingTimeout in every service</a><span>RabbitMQ partitioned, blocked by an alarm, or a node missing</span></li>
@@ -286,141 +226,78 @@
       <li><a href="https://academy.ozarland.com/runbooks/scheduling/no-valid-host-with-free-capacity/">"No valid host was found", although capacity exists</a><span>Placement, filters and what the scheduler really saw</span></li>
       <li><a href="https://academy.ozarland.com/runbooks/lifecycle/instance-stuck-in-build-waiting-for-vif-plugged/">Instance stuck in BUILD, then ERROR</a><span>Waiting for vif_plugged</span></li>
     </ul>
-    <p class="intro" style="margin-top: 1rem"><a href="https://academy.ozarland.com/runbooks/#-start-from-what-you-see">Every symptom</a>.</p>
-  </section>
-
-  <section aria-labelledby="academy">
-    <h2 id="academy">OzarLand Academy</h2>
-    <p class="intro dropcap">One learning path across one island, from the first concepts to production.</p>
-    <div class="spread">
-      <ol class="trail">
-        <li class="stop" style="--accent: var(--village)"><p class="step">Stop 0 · Begin</p><p class="name"><img src="assets/icon-village.svg" alt="" width="26" height="26"><a href="https://academy.ozarland.com/village/">LUMO's village</a></p><p>OpenStack's concepts, told as a story.</p></li>
-        <li class="stop" style="--accent: var(--lab)"><p class="step">Stop 1 · Discover</p><p class="name"><img src="assets/icon-lab.svg" alt="" width="26" height="26"><a href="https://academy.ozarland.com/lab/">Quick lab</a></p><p>A disposable OpenStack in about an hour.</p></li>
-        <li class="stop" style="--accent: var(--deploy)"><p class="step">Stop 2 · Deploy</p><p class="name"><img src="assets/icon-deploy.svg" alt="" width="26" height="26"><a href="https://academy.ozarland.com/deploy/">Deployment patterns</a></p><p>Kolla-Ansible choices, compared.</p></li>
-        <li class="stop" style="--accent: var(--day2)"><p class="step">Stop 3 · Operate</p><p class="name"><img src="assets/icon-day2.svg" alt="" width="26" height="26"><a href="https://academy.ozarland.com/day2/">Kolla-Ansible Academy</a></p><p>Day-2 operations, read from the source.</p></li>
-        <li class="stop" style="--accent: var(--runbooks)"><p class="step">Stop 4 · Intervene</p><p class="name"><img src="assets/icon-runbooks.svg" alt="" width="26" height="26"><a href="https://academy.ozarland.com/runbooks/">VM runbooks</a></p><p>Instance and hypervisor problems, by symptom.</p></li>
-        <li class="stop" style="--accent: var(--production)"><p class="step">Stop 5 · Go to production</p><p class="name"><img src="assets/icon-production.svg" alt="" width="26" height="26"><a href="https://academy.ozarland.com/production/">Production guide</a></p><p>One operational lesson per memo.</p></li>
-        <li class="stop" style="--accent: var(--okd)"><p class="step">Stop 6 · Compare</p><p class="name"><img src="assets/icon-okd.svg" alt="" width="26" height="26"><a href="https://academy.ozarland.com/okd/">OKD OpenStack lab</a></p><p>OpenStack run by Kubernetes operators.</p></li>
-        <li class="stop" style="--accent: var(--skills)"><p class="step">Stop 7 · Equip</p><p class="name"><img src="assets/icon-skills.svg" alt="" width="26" height="26"><a href="https://academy.ozarland.com/skills/">Operator skills</a></p><p>An operator's method for your AI assistant.</p></li>
-      </ol>
-      <figure class="scene chapters">
-        <img src="assets/home/chapters-map.webp" width="1200" height="675" loading="lazy"
-             alt="An open parchment book shows an island with a continuous dotted route connecting eight circular markers.">
-      </figure>
+    <a class="all" href="https://academy.ozarland.com/runbooks/#-start-from-what-you-see">Every symptom</a>
     </div>
   </section>
 
-  <section aria-labelledby="ai">
-    <h2 id="ai">OzarLand AI</h2>
-    <p class="intro">Learn AI from zero, then run it on OpenStack: five steps on <a href="https://ai.ozarland.com/">ai.ozarland.com</a>,
-    one idea per page, every claim sourced.</p>
-    <ol class="trail">
-      <li class="stop" style="--accent: var(--ai)"><p class="step">Step 1</p><p class="name"><a href="https://ai.ozarland.com/understand/">Understand AI</a></p><p>What a model is and how it answers.</p></li>
-      <li class="stop" style="--accent: var(--ai)"><p class="step">Step 2</p><p class="name"><a href="https://ai.ozarland.com/hardware/">The hardware</a></p><p>GPUs, their memory, and how to share one.</p></li>
-      <li class="stop" style="--accent: var(--ai)"><p class="step">Step 3</p><p class="name"><a href="https://ai.ozarland.com/gpus/">GPUs in OpenStack</a></p><p>Passthrough, vGPU, Placement and Kolla-Ansible.</p></li>
-      <li class="stop" style="--accent: var(--ai)"><p class="step">Step 4</p><p class="name"><a href="https://ai.ozarland.com/run/">Run AI on OpenStack</a></p><p>Serve a model, size it, operate it.</p></li>
-      <li class="stop" style="--accent: var(--ai)"><p class="step">Step 5</p><p class="name"><a href="https://ai.ozarland.com/operators/">AI for operators</a></p><p>Assistants, skills and safety rules.</p></li>
-    </ol>
-    <p class="actions" style="margin-top: 1rem"><a class="cta primary" href="https://ai.ozarland.com/">Start with AI</a></p>
+  <section class="band" aria-labelledby="ways">
+    <div class="wrap">
+    <h2 id="ways">Five ways in, one body of knowledge</h2>
+    <ul class="ways">
+      <li><a class="name" href="https://academy.ozarland.com/">Academy</a><span><strong>Learn.</strong> From the first concepts to production, one stop at a time.</span><small>Kolla-Ansible studied from its source, release by release</small></li>
+      <li><a class="name" href="https://academy.ozarland.com/runbooks/">Runbooks</a><span><strong>Repair.</strong> Instance and hypervisor problems, by symptom. Each page shows its status.</span><small>Read-only checks first</small></li>
+      <li><a class="name" href="https://labs.ozarland.com/">Labs</a><span><strong>Practise.</strong> Type real commands on a simulated cloud, inside your browser.</span><small>Nothing to install, no account</small></li>
+      <li><a class="name" href="https://ai.ozarland.com/">AI</a><span><strong>Extend.</strong> Learn AI from zero, then run it on OpenStack: models, GPUs, serving.</span><small>Five steps, every claim sourced</small></li>
+      <li><a class="name" href="https://book.ozarland.com/">Book</a><span><strong>Step back.</strong> <em>OpenStack, the Day After Tomorrow</em>: operating mission-critical platforms.</span><small>Twenty chapters, free to read</small></li>
+    </ul>
+    </div>
   </section>
 
-  <section aria-labelledby="community">
-    <h2 id="community">The community</h2>
-    <div class="spread">
-      <figure class="scene">
-        <img src="assets/home/community-scriptorium.webp" width="1200" height="800" loading="lazy"
-             alt="Six OzarLand characters, including Noor in a wheelchair with an abacus, work around a map-covered table in a bright library.">
-      </figure>
-      <div class="cards">
-        <div class="card">
-          <h3>Newcomer path</h3>
-          <p>Five short pages, read in order.</p>
-          <p><a href="https://github.com/OzarLand/ozarland/tree/main/newcomers">Start the newcomer path</a></p>
-        </div>
-        <div class="card">
-          <h3>Discussions</h3>
-          <p>Questions and experience, in public.</p>
-          <p><a href="https://github.com/OzarLand/ozarland/discussions">Open the Discussions</a></p>
-        </div>
-        <div class="card">
-          <h3>Contribute</h3>
-          <p>Confirm a page or share a problem you solved.</p>
-          <p><a href="https://github.com/OzarLand/ozarland/blob/main/newcomers/first-contribution.md">Your first contribution</a></p>
-        </div>
-        <div class="card">
-          <h3><img src="assets/icon-book.svg" alt="" width="26" height="26">Deeper reading</h3>
-          <p><em>OpenStack, the Day After Tomorrow</em>.</p>
-          <p><a href="https://book.ozarland.com/">Read the book</a></p>
-        </div>
+  <section class="scene community" aria-labelledby="community">
+    <picture><img src="assets/img/network.webp" width="1600" height="900" loading="lazy" alt="Operators at separate desks in the dark, linked to each other by lines of light."></picture>
+    <div class="wrap">
+      <h2 id="community">Someone, somewhere, has already solved it. Write it down once, and everyone has it.</h2>
+      <p>Confirm a page on your own platform, share a problem you solved, or ask a question in public. New here? Read the
+      <a href="https://github.com/OzarLand/ozarland/tree/main/newcomers">newcomer path</a>, five short pages.</p>
+      <div class="actions">
+        <a class="button first" href="https://github.com/OzarLand/ozarland/blob/main/newcomers/first-contribution.md">Your first contribution</a>
+        <a class="button" href="https://github.com/OzarLand/ozarland/discussions">Ask a question</a>
       </div>
     </div>
   </section>
 
-  <section class="about" aria-labelledby="about">
-    <h2 id="about">Who is behind OzarLand</h2>
-    <div class="spread">
-      <figure class="scene">
-        <img src="assets/home/author-desk.webp" width="1200" height="800" loading="lazy"
-             alt="An open blank book, quill, inkwell, brass lantern and rolled maps sit on a writing desk beside a sea-facing window.">
-      </figure>
-      <div class="plate ornate">
-        <p class="role">Soufian Zaouam, platform engineer and OpenStack operator.</p>
-        <p class="dropcap">I have run the Day-2 operation of mission-critical OpenStack clouds for more than five years,
-        from several hundred to around a thousand compute nodes.</p>
-        <p>I started OzarLand in October 2026, in my own name and my own time, and build it with AI agents:
-        <a href="https://github.com/OzarLand/ozarland/blob/main/docs/how-ozarland-is-built.md">how OzarLand is built</a>.</p>
+  <section class="band trust" aria-labelledby="trust">
+    <div class="wrap">
+    <h2 id="trust">Every page says how far it was checked</h2>
+<!-- status-home:start -->
+    <p>111 runbooks and deployment patterns today. None is validated yet: you could be the first to confirm one.</p>
+    <ul class="statuses">
+      <li><strong class="count">59</strong><code>draft</code>Not yet run by anyone other than its author.</li>
+      <li><strong class="count">52</strong><code>lab-verified</code>Run on a lab by someone other than its author.</li>
+      <li class="none"><strong class="count">0</strong><code>validated</code>Confirmed by a human operator on a real platform.</li>
+    </ul>
+<!-- status-home:end -->
+    <p>Only people can validate a page: <a href="https://github.com/OzarLand/ozarland/blob/main/docs/how-ozarland-is-built.md">how OzarLand is built</a>.</p>
+    </div>
+  </section>
+
+  <section class="band about" aria-labelledby="about">
+    <div class="wrap">
+      <h2 id="about">Built by an operator, in the open</h2>
+      <div>
+        <p>I am Soufian Zaouam, platform engineer. I have run the Day-2 operation of mission-critical OpenStack clouds for
+        more than five years, from several hundred to around a thousand compute nodes.</p>
+        <p>I started OzarLand in October 2026, in my own name and my own time, and build it with AI agents.</p>
         <p class="links">
-          <a class="cta primary" href="https://www.linkedin.com/in/soufian-zaouam/">LinkedIn</a>
-          <a class="cta" href="https://github.com/soufian-zaouam">GitHub</a>
+          <a href="https://www.linkedin.com/in/soufian-zaouam/">LinkedIn</a>
+          <a href="https://github.com/soufian-zaouam">GitHub</a>
+          <a href="https://github.com/OzarLand/ozarland/blob/main/docs/how-ozarland-is-built.md">How OzarLand is built</a>
         </p>
       </div>
     </div>
-    <h3 class="works-title" id="works">What I share on OzarLand</h3>
-    <ul class="work" aria-labelledby="works">
-      <li style="--accent: var(--book)"><strong><a href="https://book.ozarland.com/">OpenStack, the Day After Tomorrow</a></strong>
-        <span>My book on operating mission-critical OpenStack.</span></li>
-      <li style="--accent: var(--runbooks)"><strong><a href="https://academy.ozarland.com/runbooks/">VM runbooks</a></strong>
-        <span>What to check when a VM or hypervisor goes wrong.</span></li>
-      <li style="--accent: var(--production)"><strong><a href="https://academy.ozarland.com/production/">Production guide</a></strong>
-        <span>The decisions that matter in production.</span></li>
-      <li style="--accent: var(--skills)"><strong><a href="https://academy.ozarland.com/skills/">Operator skills</a></strong>
-        <span>My operating method, for an AI assistant.</span></li>
-      <li style="--accent: var(--ai)"><strong><a href="https://ai.ozarland.com/">OzarLand AI</a></strong>
-        <span>AI from zero, then on OpenStack.</span></li>
-      <li style="--accent: var(--lab)"><strong><a href="https://academy.ozarland.com/lab/">Quick lab</a></strong>
-        <span>A disposable OpenStack to break and repair.</span></li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="trust">
-    <h2 id="trust">What makes a page trustworthy</h2>
-    <p class="intro">Every runbook and deployment pattern shows how far it was checked, under its title:</p>
-    <ul class="seals">
-      <li><img src="assets/home/seal-draft.webp" alt="" width="240" height="240" loading="lazy">
-        <div><strong>draft</strong><span>Not yet run by anyone other than its author.</span></div></li>
-      <li><img src="assets/home/seal-lab-verified.webp" alt="" width="240" height="240" loading="lazy">
-        <div><strong>lab-verified</strong><span>Run on a lab by someone other than its author.</span></div></li>
-      <li><img src="assets/home/seal-validated.webp" alt="" width="240" height="240" loading="lazy">
-        <div><strong>validated</strong><span>Confirmed by a human operator on a real platform.</span></div></li>
-    </ul>
-<!-- status-home:start -->
-    <p class="intro counts"><strong>Today:</strong> 111 runbooks and deployment patterns. <strong>52</strong> lab-verified, <strong>59</strong> draft, <strong>0</strong> validated by a human operator so far.</p>
-<!-- status-home:end -->
-    <p class="intro">Validated only by people: <a href="https://github.com/OzarLand/ozarland/blob/main/docs/how-ozarland-is-built.md">how OzarLand is built</a>.</p>
   </section>
 </main>
 
-<div class="colophon">
-  <img src="assets/home/colophon.webp" width="1600" height="400" loading="lazy"
-       alt="A closed leather-bound book rests on a library shelf among volumes with blank spines.">
-</div>
 <footer>
   <div class="wrap">
+    <span class="brand"><img src="assets/favicon.svg" alt="" width="26" height="26">OzarLand</span>
+    <div>
     <p>OzarLand is an independent community initiative, run in a personal capacity and free. OpenStack is a project of the
     OpenInfra Foundation community; OzarLand is not affiliated with or endorsed by it.</p>
     <p>Content licensed under the <a href="https://github.com/OzarLand/ozarland/blob/main/LICENSE">Apache License 2.0</a>.
-    Sources of this page: <a href="https://github.com/OzarLand/ozarland/tree/main/site">OzarLand/ozarland</a>.
+    Sources of this page: <a href="https://github.com/OzarLand/ozarland">OzarLand/ozarland</a>.
     <a href="legal/">Legal notice and privacy</a>: no cookies, no tracking.</p>
+    </div>
   </div>
 </footer>
 </body>

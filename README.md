@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/ozarland-welcome-banner.jpg" alt="Welcome to OzarLand: signposts to the runbooks, deployment patterns, quick lab, operator skills and community, in front of an island city" width="720">
+<img src="assets/ozarland-welcome-banner.jpg" alt="OzarLand. Learn. Share. Operate OpenStack together. Behind the words, a dark data centre aisle" width="720">
 
 # OzarLand
 
-**A shared land for better OpenStack operations.**
+**Learn. Share. Operate OpenStack together.**
 
 A community-driven space where OpenStack operators share what they learn running it: fixes, deployment choices,
 experience.
@@ -49,8 +49,8 @@ experience.
 
 | You are… | Go to |
 |---|---|
-| 🌱 **New to OpenStack** | [LUMO's village](https://academy.ozarland.com/village/): the basic concepts told as a story, then the [newcomer path](newcomers/README.md): five short pages, read in order |
-| 🎓 **Learning step by step** | [OzarLand Academy](https://academy.ozarland.com/): one learning path that starts with a story (stop 0) and goes through seven stops, from a disposable lab to production and beyond |
+| 🌱 **New to OpenStack** | [Cloud basics](https://academy.ozarland.com/village/): why each piece of a cloud exists, then the [newcomer path](newcomers/README.md): five short pages, read in order |
+| 🎓 **Learning step by step** | [OzarLand Academy](https://academy.ozarland.com/): one learning path that starts with the basic concepts (stop 0) and goes through seven stops, from a disposable lab to production and beyond |
 | 🧪 **Want to try OpenStack** | [Quick lab](https://academy.ozarland.com/lab/): one VM, about one hour, one command to delete it |
 | 🔧 **Fixing a problem with a VM** | [VM runbooks](https://academy.ozarland.com/runbooks/#index): step-by-step guides to diagnose and fix a known problem; find your symptom |
 | 🏗️ **Deploying a platform** | [Deployment patterns](https://academy.ozarland.com/deploy/#index): how platforms are built with Kolla-Ansible, today from lab deployments, and what each choice implies |
@@ -115,7 +115,7 @@ flowchart TB
 
 | Repository | What it holds |
 |---|---|
-| 🎓 [ozarland-academy](https://github.com/OzarLand/ozarland-academy) | **[OzarLand Academy](https://academy.ozarland.com/)**, the learning path: [LUMO's village](https://academy.ozarland.com/village/) (stop 0, the basic concepts as a story), then seven stops: [Quick lab](https://academy.ozarland.com/lab/), [Deployment patterns](https://academy.ozarland.com/deploy/) with Kolla-Ansible (one of the common tools that install OpenStack), [Kolla-Ansible Academy](https://academy.ozarland.com/day2/) (day-2 operations), [VM runbooks](https://academy.ozarland.com/runbooks/) for instance problems, [Production guide](https://academy.ozarland.com/production/), [OKD OpenStack lab](https://academy.ozarland.com/okd/), [Operator skills](https://academy.ozarland.com/skills/) (Agent Skills for Claude, also a Claude Code plugin) |
+| 🎓 [ozarland-academy](https://github.com/OzarLand/ozarland-academy) | **[OzarLand Academy](https://academy.ozarland.com/)**, the learning path: [Cloud basics](https://academy.ozarland.com/village/) (stop 0, the basic concepts), then seven stops: [Quick lab](https://academy.ozarland.com/lab/), [Deployment patterns](https://academy.ozarland.com/deploy/) with Kolla-Ansible (one of the common tools that install OpenStack), [Kolla-Ansible Academy](https://academy.ozarland.com/day2/) (day-2 operations), [VM runbooks](https://academy.ozarland.com/runbooks/) for instance problems, [Production guide](https://academy.ozarland.com/production/), [OKD OpenStack lab](https://academy.ozarland.com/okd/), [Operator skills](https://academy.ozarland.com/skills/) (Agent Skills for Claude, also a Claude Code plugin) |
 | `ozarland` (here) | The newcomer path, the community rules, the templates, the [Discussions](https://github.com/OzarLand/ozarland/discussions) |
 
 Status, planned and archived repositories: [current repositories](docs/repositories.md#current-repositories).
