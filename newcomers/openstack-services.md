@@ -70,6 +70,7 @@ know and mark them (`**Kolla-Ansible:**`, `**Any:**`). If yours is missing, addi
 
 ## Go further
 
+- Next on the path of OzarLand: [stage 2, Use](https://ozarland.com/use/), where you type your first commands in a lab.
 - Next on the newcomer path: the [glossary](glossary.md), for the words this page used without explaining.
 - [VM runbooks](https://academy.ozarland.com/runbooks/): what to do when one of these services lets an instance down.
 - [Deployment patterns](https://academy.ozarland.com/deploy/): how operators deploy these services, and the choices they made.

@@ -9,9 +9,24 @@ five years and wrote the book *OpenStack, the Day After Tomorrow*. Content is in
 own llms.txt with the list of its pages, and every academy page is also published as Markdown (index.md next to
 the page).
 
+## The path
+
+One learning path crosses the five sites, in six stages. Its steps, as data: https://ozarland.com/path.json
+
+- [1. Understand](https://ozarland.com/understand/): what a cloud is made of
+- [2. Use](https://ozarland.com/use/): create VMs, networks and disks, in labs that run in the browser
+- [3. Deploy](https://ozarland.com/deploy/): from empty servers to a cloud, with Kolla-Ansible
+- [4. Operate](https://ozarland.com/operate/): run it, change it, every day
+- [5. Repair](https://ozarland.com/repair/): from a symptom to its cause
+- [6. Advanced](https://ozarland.com/advanced/): network, storage, high availability, live migration, OKD, AI, leading a platform
+
+## OzarLand labs
+
+- [OzarLand labs](https://labs.ozarland.com/): OpenStack and Kolla-Ansible labs in the browser; its llms.txt lists every lab
+
 ## OzarLand Academy
 
-- [OzarLand Academy](https://academy.ozarland.com/): the learning path, one module per step; its llms.txt lists every module
+- [OzarLand Academy](https://academy.ozarland.com/): the pages to read, one module per subject; its llms.txt lists every module
 - [VM runbooks](https://academy.ozarland.com/runbooks/): symptom-driven runbooks for instance and hypervisor problems, read-only checks first
 - [Kolla-Ansible Academy](https://academy.ozarland.com/day2/): Kolla-Ansible Day-2 operations learned from the source code, one study per OpenStack release (default 2026.1)
 - [Deployment patterns](https://academy.ozarland.com/deploy/): ways to deploy OpenStack with Kolla-Ansible, compared rather than prescribed

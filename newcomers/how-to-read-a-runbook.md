@@ -72,6 +72,7 @@ the OpenStack CLI whatever deployed the platform.
 
 ## Go further
 
+- Next on the path of OzarLand: [what a VM creation goes through](https://academy.ozarland.com/runbooks/diagnostics/what-a-vm-creation-traverses-and-tracing-by-request-id/), in [stage 5, Repair](https://ozarland.com/repair/).
 - Next on the newcomer path: the [reading path through the runbooks](reading-path.md).
 - [VM runbooks](https://academy.ozarland.com/runbooks/): every runbook follows this structure.
 - [Deployment patterns](https://academy.ozarland.com/deploy/): deployment patterns follow a similar structure, with context and choices

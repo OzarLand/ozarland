@@ -41,6 +41,10 @@ The name stands to its right, followed by the name of the space: OzarLand Academ
 - No invented dashboard figures, no logo, no text inside a picture that the page does not also say.
 - Each picture has a text that describes it. Decorative ornaments are not used.
 
+## Navigation
+
+See [navigation](navigation.md).
+
 ## Words
 
 The tagline is *Learn. Share. Operate OpenStack together.* Pages speak about clouds, hosts and operators in plain

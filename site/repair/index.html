@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<!-- Written by tools/build_path.py: do not edit. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repair: find the cause, then act · OzarLand</title>
+<meta name="description" content="Stage 5 of the OpenStack learning path of OzarLand. At the end you can go from a symptom to its cause, and repair without making it worse.">
+<link rel="canonical" href="https://ozarland.com/repair/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/path.css">
+<link rel="stylesheet" href="../assets/bar.css">
+<meta name="theme-color" content="#04101e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OzarLand">
+<meta property="og:title" content="Repair: find the cause, then act · OzarLand">
+<meta property="og:description" content="Stage 5 of the OpenStack learning path of OzarLand. At the end you can go from a symptom to its cause, and repair without making it worse.">
+<meta property="og:url" content="https://ozarland.com/repair/">
+<meta property="og:image" content="https://ozarland.com/assets/img/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="module" src="../assets/path.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="ozb">
+<div class="ozb__row">
+<a class="ozb__brand" href="../"><img src="../assets/favicon.svg" alt="" width="30" height="30">OzarLand</a>
+<nav class="ozb__stages" aria-label="Stages of the path"><a href="../understand/"><span>1</span>Understand</a><a href="../use/"><span>2</span>Use</a><a href="../deploy/"><span>3</span>Deploy</a><a href="../operate/"><span>4</span>Operate</a><a href="../repair/" aria-current="page"><span>5</span>Repair</a><a href="../advanced/"><span>6</span>Advanced</a></nav>
+<div class="ozb__side"><a href="../search/">Search</a><a class="ozb__incident" href="../incident/">Incident</a></div>
+</div>
+<details class="ozb__pick"><summary>Stage 5 of 6: Repair</summary><nav aria-label="All the stages"><a href="../understand/"><span>1</span>Understand</a><a href="../use/"><span>2</span>Use</a><a href="../deploy/"><span>3</span>Deploy</a><a href="../operate/"><span>4</span>Operate</a><a href="../repair/" aria-current="page"><span>5</span>Repair</a><a href="../advanced/"><span>6</span>Advanced</a></nav></details>
+</header>
+<main id="main" tabindex="-1">
+<div class="head"><div class="wrap">
+<div><p class="muted">Stage 5 of 6</p><h1>Repair</h1><p class="can">At the end you can go from a symptom to its cause, and repair without making it worse.</p></div>
+<p class="muted">For you if: the phone rings.<br>3 pages · 16 labs, 7 h 15 min</p>
+</div></div>
+<div class="wrap body two">
+<div>
+<section class="group"><h2>Method</h2>
+<ol>
+<li class="step"><label><input type="checkbox" value="https://github.com/OzarLand/ozarland/blob/main/newcomers/how-to-read-a-runbook.md" aria-label="Done: How to read a runbook"></label><span class="kind kind-read">Read</span><a href="https://github.com/OzarLand/ozarland/blob/main/newcomers/how-to-read-a-runbook.md">How to read a runbook</a><span></span></li>
+<li class="step"><label><input type="checkbox" value="https://academy.ozarland.com/runbooks/diagnostics/what-a-vm-creation-traverses-and-tracing-by-request-id/" aria-label="Done: What a VM creation goes through"></label><span class="kind kind-read">Read</span><a href="https://academy.ozarland.com/runbooks/diagnostics/what-a-vm-creation-traverses-and-tracing-by-request-id/">What a VM creation goes through</a><span></span></li>
+<li class="step"><label><input type="checkbox" value="https://academy.ozarland.com/runbooks/diagnostics/control-plane-down-what-still-works-for-instances/" aria-label="Done: Control plane down: what still works"></label><span class="kind kind-read">Read</span><a href="https://academy.ozarland.com/runbooks/diagnostics/control-plane-down-what-still-works-for-instances/">Control plane down: what still works</a><span></span></li>
+</ol></section>
+<section class="group"><h2>A deployment fails</h2>
+<ol>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/kolla-half/" aria-label="Done: Stopped in the middle"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/kolla-half/">Stopped in the middle</a><time>20 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/kolla-no-effect/" aria-label="Done: The change that does not arrive"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/kolla-no-effect/">The change that does not arrive</a><time>25 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/kolla-database/" aria-label="Done: The database is down"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/kolla-database/">The database is down</a><time>25 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/kolla-week/" aria-label="Done: A week without Jo"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/kolla-week/">A week without Jo</a><time>35 min</time></li>
+</ol></section>
+<section class="group"><h2>On call</h2>
+<ol>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/compute-down/" aria-label="Done: A compute host is down"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/compute-down/">A compute host is down</a><time>25 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/silent-host/" aria-label="Done: Every VM of one host is silent"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/silent-host/">Every VM of one host is silent</a><time>25 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/restart-services/" aria-label="Done: Restart two services, and cut nobody"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/restart-services/">Restart two services, and cut nobody</a><time>25 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/drain-host/" aria-label="Done: Empty a host before its maintenance"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/drain-host/">Empty a host before its maintenance</a><time>30 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/failed-builds/" aria-label="Done: Every new VM fails"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/failed-builds/">Every new VM fails</a><time>25 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/stuck-delete/" aria-label="Done: A VM that will not go away"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/stuck-delete/">A VM that will not go away</a><time>20 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/no-address/" aria-label="Done: New VMs get no address"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/no-address/">New VMs get no address</a><time>25 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/refused-key/" aria-label="Done: A new VM refuses your key"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/refused-key/">A new VM refuses your key</a><time>25 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/no-internet/" aria-label="Done: A VM that cannot reach the Internet"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/no-internet/">A VM that cannot reach the Internet</a><time>25 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/stuck-volume/" aria-label="Done: A volume stuck in detaching"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/stuck-volume/">A volume stuck in detaching</a><time>30 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/ghost-allocations/" aria-label="Done: The cloud says it is full"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/ghost-allocations/">The cloud says it is full</a><time>30 min</time></li>
+<li class="step"><label><input type="checkbox" value="https://labs.ozarland.com/labs/after-the-storm/" aria-label="Done: After the storm"></label><span class="kind kind-lab">Lab</span><a href="https://labs.ozarland.com/labs/after-the-storm/">After the storm</a><time>45 min</time></li>
+</ol></section>
+<p class="muted">The boxes you tick stay in this browser.</p>
+</div>
+<aside><h2>To look things up</h2><p>Not part of the path. Open them when you need them.</p>
+<a href="https://academy.ozarland.com/runbooks/">Runbooks by symptom</a>
+<a href="https://academy.ozarland.com/production/">One-page memos</a>
+<a href="https://academy.ozarland.com/lab/exercises/">Break and repair on real machines</a>
+</aside>
+</div>
+<nav class="turn" aria-label="Previous and next"><a href="../operate/"><small>Previous</small>Stage 4, Operate</a><a href="../advanced/"><small>Next</small>Stage 6, Advanced</a></nav>
+</main>
+<footer><div class="wrap"><span>Everything by type:</span>
+<a href="https://labs.ozarland.com/">All labs</a>
+<a href="https://academy.ozarland.com/runbooks/">All runbooks</a>
+<a href="https://academy.ozarland.com/">All modules</a>
+<a href="https://ai.ozarland.com/">AI</a>
+<a href="https://book.ozarland.com/">The book</a>
+<a href="../#community">Community</a>
+<a href="https://github.com/OzarLand">GitHub</a>
+<a href="../legal/">Legal notice and privacy</a>
+</div></footer>
+</body>
+</html>
