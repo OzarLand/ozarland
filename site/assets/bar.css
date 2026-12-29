@@ -19,6 +19,7 @@
 .ozb__side a.ozb__incident { border-color: #6b2a30; background: #1d0b12; color: #ff8a7d; }
 .ozb__side a.ozb__incident:hover { color: #e6f3fc; }
 .ozb__pick { display: none; border-top: 1px solid #22425f; background: #0a2036; }
+.ozb .ozb__pick summary { margin: 0; color: #e6f3fc; font-weight: 500; }
 .ozb__pick summary { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 20px; cursor: pointer; list-style: none; }
 .ozb__pick summary::-webkit-details-marker { display: none; }
 .ozb__pick summary::after { content: "All stages"; color: #7fdcff; text-decoration: underline; text-underline-offset: 0.2em; }
