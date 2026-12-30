@@ -29,17 +29,11 @@ body:
       placeholder: "nova, neutron, ovn"
     validations:
       required: true
-  - type: dropdown
+  - type: input
     id: deployment
     attributes:
       label: Deployment method
-      options:
-        - kolla-ansible
-        - openstack-ansible
-        - charmed
-        - vendor distribution
-        - manual / other
-        - not relevant
+      placeholder: "kolla-ansible, openstack-ansible, charmed, vendor distribution, manual, or not relevant"
     validations:
       required: true
   - type: textarea

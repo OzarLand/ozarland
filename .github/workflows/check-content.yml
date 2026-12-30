@@ -25,3 +25,5 @@ jobs:
         run: python3 tools/check_content.py --root . $(git ls-files '*.md')
       - name: The pages of the path match site/path.json
         run: python3 tools/build_path.py --check
+      - name: The filter of the questions and discussions
+        run: python3 tools/build_community.py --test

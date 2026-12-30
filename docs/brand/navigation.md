@@ -9,6 +9,8 @@ with subjects to choose from.
 - Reading and labs share one list. What one looks up without following the path (runbooks by symptom, releases, memos) is
   beside it, under *To look things up*.
 - An incident is not a stage. The red button leads straight to the symptoms.
+- *Questions* is beside the search. It leads to the questions and answers (GitHub issues) and to the discussions, which
+  `tools/build_community.py` writes at each publication. On a phone it is at the end of *All stages*.
 
 ## Files
 

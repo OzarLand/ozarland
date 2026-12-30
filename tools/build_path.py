@@ -70,9 +70,9 @@ def bar(path, root, current=None):
 <div class="ozb__row">
 <a class="ozb__brand" href="{root or './'}"><img src="{root}assets/favicon.svg" alt="" width="30" height="30">OzarLand</a>
 <nav class="ozb__stages" aria-label="Stages of the path">{stages}</nav>
-<div class="ozb__side"><a href="{root}search/">Search</a><a class="ozb__incident" href="{root}incident/">Incident</a></div>
+<div class="ozb__side"><a class="ozb__ask" href="{root}questions/">Questions</a><a href="{root}search/">Search</a><a class="ozb__incident" href="{root}incident/">Incident</a></div>
 </div>
-<details class="ozb__pick"><summary>{title}</summary><nav aria-label="All the stages">{stages}</nav></details>
+<details class="ozb__pick"><summary>{title}</summary><nav aria-label="All the stages">{stages}<a class="ozb__more" href="{root}questions/">Questions and discussions</a></nav></details>
 </header>"""
 
 
@@ -82,9 +82,11 @@ FOOTER = """<footer><div class="wrap"><span>Everything by type:</span>
 <a href="https://academy.ozarland.com/">All modules</a>
 <a href="https://ai.ozarland.com/">AI</a>
 <a href="https://book.ozarland.com/">The book</a>
-<a href="../#community">Community</a>
+<a href="../questions/">Questions</a>
+<a href="../discussions/">Discussions</a>
 <a href="https://github.com/OzarLand">GitHub</a>
 <a href="../legal/">Legal notice and privacy</a>
+<span>Hosted on GitHub Pages, served over HTTPS.</span>
 </div></footer>"""
 
 
@@ -226,7 +228,7 @@ def fill(text, name, body):
 def sitemap(path, old):
     """The dates that are there stay; a new page has none until someone writes one."""
     dates = dict(re.findall(r"<loc>(.*?)</loc>\s*<lastmod>(.*?)</lastmod>", old))
-    places = ["", *(i + "/" for i, _ in names(path)), "incident/", "legal/"]
+    places = ["", *(i + "/" for i, _ in names(path)), "incident/", "questions/", "discussions/", "legal/"]
     rows = "".join(f"  <url>\n    <loc>{HOME}{p}</loc>\n" + (f"    <lastmod>{dates[HOME + p]}</lastmod>\n" if HOME + p in dates else "") + "  </url>\n" for p in places)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<!-- lastmod: date of the last change to the page; update it with the page. -->\n'
             f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{rows}</urlset>\n')

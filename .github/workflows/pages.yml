@@ -1,7 +1,8 @@
 name: pages
 
 # Publishes site/, the home page of OzarLand at https://ozarland.com/, with
-# GitHub Pages. site/ is plain HTML: nothing is built. The custom domain is
+# GitHub Pages. site/ is plain HTML; only /questions/ and /discussions/ are
+# written here, from the issues and discussions (tools/build_community.py). The custom domain is
 # set in Settings, Pages (GitHub Pages ignores a CNAME file when a workflow
 # deploys). The learning path is a separate site, https://academy.ozarland.com/,
 # published by OzarLand/ozarland-academy.
@@ -11,7 +12,18 @@ on:
     branches: [main]
     paths:
       - "site/**"
+      - "tools/build_community.py"
+      - "tools/build_path.py"
       - ".github/workflows/pages.yml"
+  issues:
+    types: [opened, edited, deleted, transferred, closed, reopened, labeled, unlabeled]
+  issue_comment:
+  discussion:
+    types: [created, edited, deleted, transferred, category_changed, answered, unanswered]
+  discussion_comment:
+  # The questions of ozarland-academy do not start this workflow: they are read every hour.
+  schedule:
+    - cron: "23 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -25,12 +37,23 @@ jobs:
   # Two jobs: when the artifact was uploaded and deployed in the same job, the deployment sometimes started before
   # the artifact was listed ("No artifacts named github-pages were found") and the run failed.
   build:
+    # A comment on a pull request is not on the site.
+    if: ${{ !github.event.issue.pull_request }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: read
+      discussions: read
     steps:
       # The organization requires actions pinned to a full commit SHA.
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
+      # If GitHub does not answer, this fails and the site that is online stays as it is.
+      - name: Questions and discussions
+        run: python3 tools/build_community.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
