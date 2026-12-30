@@ -21,7 +21,8 @@ on:
   discussion:
     types: [created, edited, deleted, transferred, category_changed, answered, unanswered]
   discussion_comment:
-  # The questions of ozarland-academy do not start this workflow: they are read every hour.
+  # The questions of ozarland-academy do not start this workflow: they are read every hour,
+  # or later: GitHub delays or drops scheduled runs.
   schedule:
     - cron: "23 * * * *"
   workflow_dispatch:
