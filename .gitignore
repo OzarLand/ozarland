@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+# Written at each publication by tools/build_community.py
+/site/questions/
+/site/discussions/

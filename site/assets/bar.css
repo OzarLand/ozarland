@@ -24,12 +24,15 @@
 .ozb__pick summary::-webkit-details-marker { display: none; }
 .ozb__pick summary::after { content: "All stages"; color: #7fdcff; text-decoration: underline; text-underline-offset: 0.2em; }
 .ozb__pick a { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 20px; border-top: 1px solid #22425f; }
-@media (max-width: 1080px) {
+.ozb__pick .ozb__more { display: none; }
+@media (max-width: 1200px) {
   .ozb__stages { display: none; }
   .ozb__side { margin-left: auto; }
   .ozb__pick { display: block; }
 }
 @media (max-width: 480px) {
+  .ozb__side .ozb__ask { display: none; }
+  .ozb__pick .ozb__more { display: flex; }
   .ozb__row { min-height: 60px; padding: 0 14px; gap: 10px; }
   .ozb__brand img { width: 126px; height: 36px; }
   .ozb__side a { padding: 0 10px; }
