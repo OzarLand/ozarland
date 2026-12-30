@@ -210,6 +210,16 @@
           ]
         },
         {
+          "title": "Investigate, one command at a time",
+          "steps": [
+            {"kind": "read", "title": "From Nova to the guest", "url": "https://academy.ozarland.com/investigations/commands/instance/"},
+            {"kind": "read", "title": "The network path", "url": "https://academy.ozarland.com/investigations/commands/network/"},
+            {"kind": "read", "title": "The storage path", "url": "https://academy.ozarland.com/investigations/commands/storage/"},
+            {"kind": "read", "title": "The control plane, and one full investigation", "url": "https://academy.ozarland.com/investigations/commands/control-plane/"},
+            {"kind": "read", "title": "Six incidents, and what was decided", "url": "https://academy.ozarland.com/investigations/cases/"}
+          ]
+        },
+        {
           "title": "A deployment fails",
           "steps": [
             {"kind": "lab", "title": "Stopped in the middle", "url": "https://labs.ozarland.com/labs/kolla-half/", "minutes": 20},
@@ -238,6 +248,7 @@
       ],
       "look": [
         {"title": "Runbooks by symptom", "url": "https://academy.ozarland.com/runbooks/"},
+        {"title": "Error messages, one by one", "url": "https://academy.ozarland.com/investigations/errors/"},
         {"title": "One-page memos", "url": "https://academy.ozarland.com/production/"},
         {"title": "Break and repair on real machines", "url": "https://academy.ozarland.com/lab/exercises/"}
       ]
@@ -360,6 +371,7 @@
     "https://academy.ozarland.com/day2/": "operate",
     "https://academy.ozarland.com/runbooks/": "repair",
     "https://academy.ozarland.com/production/": "repair",
+    "https://academy.ozarland.com/investigations/": "repair",
     "https://academy.ozarland.com/okd/": "advanced",
     "https://academy.ozarland.com/advanced/": "advanced",
     "https://academy.ozarland.com/skills/": "advanced",

@@ -193,7 +193,8 @@ def incident_page(path):
 <ul>
 {lines}
 </ul>
-<a class="all" href="{RUNBOOKS}#-start-from-what-you-see">Every symptom</a></div></section>
+<a class="all" href="{RUNBOOKS}#-start-from-what-you-see">Every symptom</a>
+<a class="all" href="https://academy.ozarland.com/investigations/errors/">You have an exact error message</a></div></section>
 <section class="wrap body after"><h2>When it is over</h2><p>Stage 5 lets you live incidents like these in a lab, before the next one.</p>
 <a class="button" href="../repair/">Stage 5, Repair</a></section>"""
     return page(path, "incident", "OpenStack incident: start from what you see",

@@ -41,7 +41,7 @@ aside a { display: block; padding: 0.7rem 0; border-top: 1px solid var(--line); 
 .incident > div { padding: clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 4vw, 3.5rem); } .incident h1 { font-size: clamp(2rem, 4vw, 3rem); }
 .incident p { margin: 0.7rem 0 1.4rem; color: #e3b9b6; } .incident li { position: relative; padding: 0.9rem 0; border-top: 1px solid #6b2a30; }
 .incident li a { display: block; color: var(--text); font-size: 1.125rem; font-weight: 600; text-decoration: none; } .incident li a::after { content: ""; position: absolute; inset: 0; } .incident li a:hover { text-decoration: underline; }
-.incident li span { color: #e3b9b6; } .incident .all { display: inline-block; padding-block: 0.8rem; color: var(--alert); font-weight: 600; }
+.incident li span { color: #e3b9b6; } .incident .all { display: inline-block; margin-right: 1.6rem; padding-block: 0.8rem; color: var(--alert); font-weight: 600; }
 .after h2 { font-size: 1.9rem; } .after p { margin: 0.7rem 0 1.3rem; color: var(--muted); }
 .search h1 { font-size: clamp(2.2rem, 4vw, 3rem); } .search p { margin-top: 0.7rem; max-width: 62ch; color: var(--muted); }
 .search input { width: 100%; min-height: 3.4rem; margin-top: 1.5rem; padding: 0 1rem; border: 1px solid var(--cyan); border-radius: 4px; background: var(--deep); color: var(--text); font: inherit; font-size: 1.15rem; }
