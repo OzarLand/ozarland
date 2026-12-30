@@ -68,7 +68,7 @@ def bar(path, root, current=None):
     title = next((f"Stage {n} of 6: {name}" for n, (i, name) in enumerate(names(path), 1) if i == current), "The path in six stages")
     return f"""<header class="ozb">
 <div class="ozb__row">
-<a class="ozb__brand" href="{root or './'}"><img src="{root}assets/favicon.svg" alt="" width="30" height="30">OzarLand</a>
+<a class="ozb__brand" href="{root or './'}"><img src="{root}assets/ozarland-logo.svg" alt="OzarLand" width="154" height="44"></a>
 <nav class="ozb__stages" aria-label="Stages of the path">{stages}</nav>
 <div class="ozb__side"><a class="ozb__ask" href="{root}questions/">Questions</a><a href="{root}search/">Search</a><a class="ozb__incident" href="{root}incident/">Incident</a></div>
 </div>
