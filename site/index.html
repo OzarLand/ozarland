@@ -133,6 +133,13 @@
   .incident .button { background: none; border-color: var(--alert); }
   .incident .button:hover { background: var(--text); }
 
+  .doors { background: var(--panel); padding-block: 2.25rem; }
+  .doors h2 { font-size: 1.5rem; }
+  .doors ul { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.25rem 1.5rem; margin-top: 1.25rem; }
+  .doors a { display: block; height: 100%; border-top: 2px solid var(--cyan); padding: 0.9rem 0 0.5rem; color: var(--muted); font-size: 0.97rem; text-decoration: none; }
+  .doors .name { display: block; margin-bottom: 0.3rem; font-size: 1.3rem; line-height: 1.2; color: var(--text); }
+  .doors a:hover .name { color: var(--cyan); }
+
   .lead { margin-top: 0.75rem; color: var(--muted); }
   .path { margin-top: 1.75rem; }
   .path li { position: relative; display: grid; grid-template-columns: 2.9rem 13.5rem minmax(0, 1fr) 15.5rem; align-items: baseline; gap: 0.25rem 1.25rem; padding: 1.25rem 0; }
@@ -169,10 +176,11 @@
   footer p { max-width: 68ch; }
   footer p + p { margin-top: 0.6rem; }
 
-  @media (max-width: 60rem) { .path li { grid-template-columns: 2.9rem minmax(0, 1fr); } .path li > :nth-child(n + 3) { grid-column: 2; } .enter ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 60rem) { .path li { grid-template-columns: 2.9rem minmax(0, 1fr); } .path li > :nth-child(n + 3) { grid-column: 2; } .enter ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .doors ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (max-width: 46rem) {
     .incident, .about .wrap, .statuses, .enter ul, footer .wrap { grid-template-columns: minmax(0, 1fr); }
     .incident > img { height: 15rem; }
+    .doors ul { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
     .hero { min-height: 38rem; } .hero p { font-size: 1.125rem; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -205,6 +213,19 @@
         <a class="button first" href="understand/">Start at stage 1</a>
         <a class="button" href="#where">Find my stage</a>
       </div>
+    </div>
+  </section>
+
+  <section class="doors" aria-labelledby="doors">
+    <div class="wrap">
+    <h2 id="doors">Go straight to</h2>
+    <ul>
+      <li><a href="https://labs.ozarland.com/"><span class="name">Labs</span>Practise on a simulated cloud, in your browser.</a></li>
+      <li><a href="https://academy.ozarland.com/"><span class="name">Academy</span>Courses and studies to run OpenStack.</a></li>
+      <li><a href="https://academy.ozarland.com/runbooks/"><span class="name">Runbooks</span>Start from a symptom, find its cause.</a></li>
+      <li><a href="https://ai.ozarland.com/"><span class="name">AI</span>Learn AI from zero, then run it on OpenStack.</a></li>
+      <li><a href="https://book.ozarland.com/"><span class="name">The book</span>OpenStack, the Day After Tomorrow.</a></li>
+    </ul>
     </div>
   </section>
 
