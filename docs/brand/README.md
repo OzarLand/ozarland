@@ -31,8 +31,18 @@ Both are under the SIL Open Font License and are served by each site itself: no 
 
 ## Sign
 
-The sign is the O of OzarLand around two servers, one of them lit in cyan: [`favicon.svg`](../../site/assets/favicon.svg).
-The name stands to its right, followed by the name of the space: OzarLand Academy, OzarLand Labs, OzarLand AI.
+The sign is a banner on its pole, with a cloud and a magnifying glass. The name stands to its right, "Ozar" in bold and
+"Land" in regular. The logo is drawn like the one of OzarOps, so that the two names read as one family.
+
+| File | Use |
+|---|---|
+| [`ozarland-logo.svg`](../../site/assets/ozarland-logo.svg) | The logo on a dark background: bar of the sites, banners |
+| [`ozarland-logo-light.svg`](../../site/assets/ozarland-logo-light.svg) | The logo on a light background |
+| [`favicon.svg`](../../site/assets/favicon.svg) | The sign alone, with thicker lines, for small sizes: tab icon, memos |
+
+Its colours belong to the logo only: banner `#1f3a6b`, edge `#c4904f`, gold `#f0b440`, cloud `#fbf4e4`, red `#da1a32`,
+name `#f0f3f6` on dark and `#1f3a6b` on light. Do not redraw it, recolour it or put it on a busy picture without a dark
+veil. The other sites hold a copy of these files. After a change here, copy them there.
 
 ## Pictures
 
