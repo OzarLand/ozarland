@@ -7,8 +7,8 @@
 .ozb a:hover { color: #7fdcff; }
 .ozb a:focus-visible, .ozb summary:focus-visible { outline: 3px solid #e6f3fc; outline-offset: -3px; }
 .ozb__row { display: flex; align-items: stretch; gap: 24px; max-width: 1392px; min-height: 68px; margin: 0 auto; padding: 0 24px; }
-.ozb__brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 600; font-stretch: 112%; }
-.ozb__brand img { display: block; width: 30px; height: 30px; }
+.ozb__brand { display: flex; align-items: center; flex: none; }
+.ozb__brand img { display: block; width: 154px; height: 44px; max-width: none; }
 .ozb__stages { display: flex; margin: 0 auto; }
 .ozb__stages a { display: flex; align-items: center; gap: 7px; padding: 0 13px; border-block: 3px solid transparent; }
 .ozb__stages span, .ozb__pick span { color: #a3bdd0; }
@@ -31,8 +31,8 @@
 }
 @media (max-width: 480px) {
   .ozb__row { min-height: 60px; padding: 0 14px; gap: 10px; }
-  .ozb__brand { font-size: 18px; gap: 8px; }
-  .ozb__brand img { width: 26px; height: 26px; }
+  .ozb__brand img { width: 126px; height: 36px; }
   .ozb__side a { padding: 0 10px; }
 }
+@media (max-width: 340px) { .ozb__brand img { width: 98px; height: 28px; } }
 @media print { .ozb { display: none; } }
