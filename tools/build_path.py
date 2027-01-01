@@ -182,7 +182,7 @@ def advanced_page(path):
 </ul></div>
 {turn(("../repair/", "Stage 5, Repair"), ("https://github.com/OzarLand/ozarland/blob/main/newcomers/first-contribution.md", "Share what you learned"))}"""
     return page(path, "advanced", "Advanced OpenStack subjects",
-                "The last stage of the OpenStack learning path of OzarLand: network, storage, high availability, live migration, OKD, AI, and leading a platform.",
+                "The last stage of the OpenStack learning path of OzarLand: network, storage, high availability, live migration, AI, and leading a platform.",
                 main, "advanced", "path.js")
 
 
@@ -212,7 +212,7 @@ def search_page(path):
 
 def home_path(path):
     lines = [(n, s["id"], s["name"], s["can"], content(steps_of(s))) for n, s in enumerate(path["stages"], 1)]
-    lines.append((6, "advanced", "Advanced", "Choose a subject and go deep: network, storage, high availability, live migration, OKD, AI, or leading a platform.",
+    lines.append((6, "advanced", "Advanced", "Choose a subject and go deep: network, storage, high availability, live migration, AI, or leading a platform.",
                   f"{len(path['advanced']['subjects'])} subjects, in any order"))
     return '    <ol class="path">\n' + "\n".join(
         f'      <li><span class="num">{n}</span><a class="name" href="{i}/">{e(name)}</a><span>{e(can)}</span><small>{facts}</small></li>'

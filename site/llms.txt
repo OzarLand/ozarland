@@ -18,7 +18,7 @@ One learning path crosses the five sites, in six stages. Its steps, as data: htt
 - [3. Deploy](https://ozarland.com/deploy/): from empty servers to a cloud, with Kolla-Ansible
 - [4. Operate](https://ozarland.com/operate/): run it, change it, every day
 - [5. Repair](https://ozarland.com/repair/): from a symptom to its cause
-- [6. Advanced](https://ozarland.com/advanced/): network, storage, high availability, live migration, OKD, AI, leading a platform
+- [6. Advanced](https://ozarland.com/advanced/): network, storage, high availability, live migration, AI, leading a platform
 
 ## OzarLand labs
 
@@ -30,10 +30,8 @@ One learning path crosses the five sites, in six stages. Its steps, as data: htt
 - [VM runbooks](https://academy.ozarland.com/runbooks/): symptom-driven runbooks for instance and hypervisor problems, read-only checks first
 - [Kolla-Ansible Academy](https://academy.ozarland.com/day2/): Run and change a live OpenStack with Kolla-Ansible: what each command does, what it interrupts, how to recover; one guide per OpenStack release (default 2026.1)
 - [Deployment patterns](https://academy.ozarland.com/deploy/): ways to deploy OpenStack with Kolla-Ansible, compared rather than prescribed
-- [Quick lab](https://academy.ozarland.com/lab/): a disposable OpenStack lab on cloud VMs in about an hour, with break-and-repair exercises
 - [Production guide](https://academy.ozarland.com/production/): visual memos for production, one operational lesson per page
 - [Investigations](https://academy.ozarland.com/investigations/): how to find the cause of an incident: twenty commands and what each one proves, six incident cases with their decisions, an index of error messages, a method
-- [OKD OpenStack lab](https://academy.ozarland.com/okd/): OpenStack run by Kubernetes operators on OKD, for operators who know Kolla-Ansible
 - [Advanced topics](https://academy.ozarland.com/advanced/): compute and network virtualization, live migration, Open vSwitch and OVN
 - [Operator skills](https://academy.ozarland.com/skills/): Agent Skills that make Claude follow a senior OpenStack operator's method
 - [Cloud basics](https://academy.ozarland.com/village/): the basic concepts of OpenStack, and why each piece of a cloud exists

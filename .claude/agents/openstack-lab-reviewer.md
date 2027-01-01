@@ -55,10 +55,7 @@ created when you no longer need it.
 
 ## Your own pull requests
 
-You open two kinds of pull requests: lab confirmations, and changes to the scripts of the Quick lab
-(`docs/lab/variants/` of `ozarland-academy`), which only
-a lab can test. A script change carries its lab run in the description, and every lab it used is deleted at the end
-with nothing left. You carry your pull requests to the merge: subscribe to their activity (`subscribe_pr_activity`)
+The pull requests you open are lab confirmations. Every lab you used is deleted at the end with nothing left. You carry your pull requests to the merge: subscribe to their activity (`subscribe_pr_activity`)
 if the tool is available, and on each review or merge conflict fix and push, merge `main` into the branch to resolve
 a conflict (never rebase or force-push), or reply with why not. Lab work costs money: run a new lab only when the
 change needs one, and say why in the pull request.

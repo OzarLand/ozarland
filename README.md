@@ -51,7 +51,7 @@ experience.
 |---|---|
 | 🌱 **New to OpenStack** | [Cloud basics](https://academy.ozarland.com/village/): why each piece of a cloud exists, then the [newcomer path](newcomers/README.md): five short pages, read in order |
 | 🎓 **Learning step by step** | [The path](https://ozarland.com/#path): six stages, Understand, Use, Deploy, Operate, Repair, Advanced, with pages to read and labs in your browser |
-| 🧪 **Want to try OpenStack** | [Labs in your browser](https://labs.ozarland.com/), with nothing to install, or the [Quick lab](https://academy.ozarland.com/lab/): one VM, about one hour, one command to delete it |
+| 🧪 **Want to try OpenStack** | [Labs in your browser](https://labs.ozarland.com/): real commands on a simulated cloud, with nothing to install |
 | 🔧 **Fixing a problem with a VM** | [VM runbooks](https://academy.ozarland.com/runbooks/#index): step-by-step guides to diagnose and fix a known problem; find your symptom |
 | 🏗️ **Deploying a platform** | [Deployment patterns](https://academy.ozarland.com/deploy/#index): how platforms are built with Kolla-Ansible, today from lab deployments, and what each choice implies |
 | 🤖 **Using an AI assistant on call** | [Operator skills](https://academy.ozarland.com/skills/): Claude skills that apply this knowledge and say how well each procedure was tested |
@@ -109,13 +109,13 @@ flowchart TB
     HUB --> KB
     subgraph KB ["Knowledge and tools"]
         direction LR
-        AC["🎓 ozarland-academy<br/>the learning path: lab, deployment patterns,<br/>day-2 operations, VM runbooks, production guide,<br/>OKD lab, operator skills"]
+        AC["🎓 ozarland-academy<br/>the learning path: deployment patterns,<br/>day-2 operations, VM runbooks, production guide,<br/>investigations, operator skills"]
     end
 ```
 
 | Repository | What it holds |
 |---|---|
-| 🎓 [ozarland-academy](https://github.com/OzarLand/ozarland-academy) | **[OzarLand Academy](https://academy.ozarland.com/)**, the learning path: [Cloud basics](https://academy.ozarland.com/village/) (stop 0, the basic concepts), then seven stops: [Quick lab](https://academy.ozarland.com/lab/), [Deployment patterns](https://academy.ozarland.com/deploy/) with Kolla-Ansible (one of the common tools that install OpenStack), [Kolla-Ansible Academy](https://academy.ozarland.com/day2/) (day-2 operations), [VM runbooks](https://academy.ozarland.com/runbooks/) for instance problems, [Production guide](https://academy.ozarland.com/production/), [Investigations](https://academy.ozarland.com/investigations/) (find the cause of an incident), [OKD OpenStack lab](https://academy.ozarland.com/okd/), [Operator skills](https://academy.ozarland.com/skills/) (Agent Skills for Claude, also a Claude Code plugin) |
+| 🎓 [ozarland-academy](https://github.com/OzarLand/ozarland-academy) | **[OzarLand Academy](https://academy.ozarland.com/)**, the learning path: [Cloud basics](https://academy.ozarland.com/village/) (the basic concepts), then the other modules: [Deployment patterns](https://academy.ozarland.com/deploy/) with Kolla-Ansible (one of the common tools that install OpenStack), [Kolla-Ansible Academy](https://academy.ozarland.com/day2/) (day-2 operations), [VM runbooks](https://academy.ozarland.com/runbooks/) for instance problems, [Production guide](https://academy.ozarland.com/production/), [Investigations](https://academy.ozarland.com/investigations/) (find the cause of an incident), [Advanced topics](https://academy.ozarland.com/advanced/), [Operator skills](https://academy.ozarland.com/skills/) (Agent Skills for Claude, also a Claude Code plugin) |
 | `ozarland` (here) | The newcomer path, the community rules, the templates, the [Discussions](https://github.com/OzarLand/ozarland/discussions) |
 
 Status, planned and archived repositories: [current repositories](docs/repositories.md#current-repositories).

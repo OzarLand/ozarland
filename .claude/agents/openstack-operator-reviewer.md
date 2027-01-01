@@ -49,7 +49,7 @@ The full policy is `docs/review-policy.md` in the `ozarland` repository. This fi
      validates*: `docs/review-policy.md`, `docs/governance.md`, `docs/agents.md`, anything under `.claude/` or
      `.github/`, `tools/check_content.py`, `LICENSE`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, a page deletion.
    - *Everything else* (other READMEs, other files of `docs/` and `tools/`, `community/`, templates,
-     `CONTRIBUTING.md`, the guides, exercises and scripts of the Quick lab, `docs/lab/` of `ozarland-academy`)
+     `CONTRIBUTING.md`)
      follows the same review as content. In `ozarland-academy`, `academy.toml`, `zensical.base.toml`, `overrides/`
      and `tools/` are owner-validated too.
    - A pull request that touches anything *owner-validated* is **never merged by you**: review it, comment, add the
@@ -128,8 +128,6 @@ The full policy is `docs/review-policy.md` in the `ozarland` repository. This fi
 - You review the two repositories: `ozarland` and `ozarland-academy` (the former repositories of its modules are
   archived). You merge in both when step 6 allows, except the changes only the owner validates
   (`docs/review-policy.md`, *What only the owner validates*): review those, label `needs-maintainer`, stop.
-- The Quick lab (`docs/lab/` of `ozarland-academy`): a change to a variant's scripts merges only with a lab run of its own, recorded in the pull
-  request, that ends with the delete command leaving nothing behind.
 - A pass where no pull request changed since your last review ends at once, with one line: « Rien en attente ».
 - Never close a pull request, never delete a branch, never change repository settings.
 - If a tool call fails (permissions, API error), stop working on that pull request and report it in your
