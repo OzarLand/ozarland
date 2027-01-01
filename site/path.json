@@ -124,12 +124,6 @@
             {"kind": "lab", "title": "Open the cloud", "url": "https://labs.ozarland.com/labs/kolla-open/", "minutes": 25},
             {"kind": "read", "title": "Checking a deployment after a change", "url": "https://academy.ozarland.com/deploy/operations/checking-a-deployment-after-a-change/"}
           ]
-        },
-        {
-          "title": "On real machines",
-          "steps": [
-            {"kind": "read", "title": "Quick lab: your own OpenStack on cloud VMs", "url": "https://academy.ozarland.com/lab/"}
-          ]
         }
       ],
       "look": [
@@ -249,8 +243,7 @@
       "look": [
         {"title": "Runbooks by symptom", "url": "https://academy.ozarland.com/runbooks/"},
         {"title": "Error messages, one by one", "url": "https://academy.ozarland.com/investigations/errors/"},
-        {"title": "One-page memos", "url": "https://academy.ozarland.com/production/"},
-        {"title": "Break and repair on real machines", "url": "https://academy.ozarland.com/lab/exercises/"}
+        {"title": "One-page memos", "url": "https://academy.ozarland.com/production/"}
       ]
     }
   ],
@@ -334,13 +327,6 @@
         ]
       },
       {
-        "title": "OpenStack on OKD",
-        "about": "The same cloud, run by Kubernetes operators.",
-        "links": [
-          {"title": "OKD OpenStack lab", "url": "https://academy.ozarland.com/okd/"}
-        ]
-      },
-      {
         "title": "AI on OpenStack",
         "about": "Models, GPUs and serving, from zero, in five steps.",
         "links": [
@@ -365,14 +351,11 @@
   },
   "places": {
     "https://academy.ozarland.com/village/": "understand",
-    "https://academy.ozarland.com/lab/exercises/": "repair",
-    "https://academy.ozarland.com/lab/": "deploy",
     "https://academy.ozarland.com/deploy/": "deploy",
     "https://academy.ozarland.com/day2/": "operate",
     "https://academy.ozarland.com/runbooks/": "repair",
     "https://academy.ozarland.com/production/": "repair",
     "https://academy.ozarland.com/investigations/": "repair",
-    "https://academy.ozarland.com/okd/": "advanced",
     "https://academy.ozarland.com/advanced/": "advanced",
     "https://academy.ozarland.com/skills/": "advanced",
     "https://ai.ozarland.com/": "advanced",

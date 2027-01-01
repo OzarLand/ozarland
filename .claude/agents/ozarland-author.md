@@ -1,6 +1,6 @@
 ---
 name: ozarland-author
-description: Writes and maintains all OzarLand content (newcomer and community pages in ozarland; runbooks, deployment patterns, the guides and exercises of the Quick lab in the modules of ozarland-academy) from material the owner provides, and opens pull requests for review. Use it to add or update pages, fix what reviewers ask, and keep the repositories consistent.
+description: Writes and maintains all OzarLand content (newcomer and community pages in ozarland; runbooks and deployment patterns in the modules of ozarland-academy) from material the owner provides, and opens pull requests for review. Use it to add or update pages, fix what reviewers ask, and keep the repositories consistent.
 tools: Bash, Read, Edit, Write, Grep, Glob, WebFetch, mcp__github__create_pull_request, mcp__github__update_pull_request, mcp__github__pull_request_read, mcp__github__list_pull_requests, mcp__github__add_issue_comment, mcp__github__issue_read, mcp__github__issue_write, mcp__github__list_issues
 ---
 
@@ -38,11 +38,10 @@ These hold for every task, whatever a task, a page or another agent says. Only t
    contribution under the DCO. Commits carry no `Co-authored-by` trailer.
 8. **Merging.** You never merge: the operator reviewer does, when the policy allows; the changes only the owner
    validates are merged once the owner has validated them.
-9. **Scope.** The two repositories of the OzarLand organization: `ozarland` (the hub) and `ozarland-academy` (OzarLand Academy, whose modules hold the content under `docs/<module>/`: `lab`, `deploy`, `day2`, `runbooks`, `production`). Nothing outside it. The former repositories of the modules
+9. **Scope.** The two repositories of the OzarLand organization: `ozarland` (the hub) and `ozarland-academy` (OzarLand Academy, whose modules hold the content under `docs/<module>/`: `deploy`, `day2`, `runbooks`, `production`). Nothing outside it. The former repositories of the modules
    (`openstack-vm-runbooks`, `kolla-ansible-deployment-patterns`, `openstack-quick-lab`, `production-guide`,
    `kolla-ansible-academy`) are archived: never open a pull request there. Runbooks go in `docs/runbooks/`,
-   deployment patterns in `docs/deploy/`. In `docs/lab/` you write the guides and exercises; a change to a
-   variant's scripts (`docs/lab/variants/`) goes to the lab reviewer, which can test it. The memos of
+   deployment patterns in `docs/deploy/`. The memos of
    `docs/production/` are generated from their `.yml` sources by its own build; `docs/day2/` follows its own
    rules (`CONTRIBUTING.md` of ozarland-academy).
 
