@@ -25,6 +25,8 @@ from build_path import SITE, page
 API = "https://api.github.com/repos/"
 HOME_REPO = "OzarLand/ozarland"
 # Where questions are read, and how a question is recognised there.
+# Modules that left the Academy: their questions stay on GitHub, and leave the page.
+REMOVED = {"Quick lab", "OKD OpenStack lab"}
 QUESTIONS = {HOME_REPO: lambda i: "kind/question" in labels(i), "OzarLand/ozarland-academy": lambda i: i["title"].startswith("Question")}
 e = html.escape
 
@@ -160,6 +162,8 @@ def questions():
             comments = read(f"{repo}/issues/{issue['number']}/comments") if issue["comments"] else []
             found = re.match(r"Question \((.+?)\): (.+)", issue["title"], re.S)
             subject, title = found.groups() if found else ("OpenStack", re.sub(r"^\[Q\]\s*", "", issue["title"]))
+            if subject in REMOVED:
+                continue
             subject = {"LUMO's village": "Cloud basics", "the whole path": "The path"}.get(subject, subject)
             state = ("answered", "Answered") if issue["state"] == "closed" else ("open", "Open")
             about = {"id": f"{repo.split('/')[1]}-{issue['number']}", "place": subject}
