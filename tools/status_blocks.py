@@ -33,21 +33,21 @@ PIE_COLORS = {"draft": "#d1d5db", "lab-verified": "#16a34a", "validated": "#2563
 # Display name of each module in the hub, and of each folder in the home page of the module.
 REPOS = {
     "runbooks": {
-        "label": "🔧 VM runbooks",
+        "label": "VM runbooks",
         "what": "in the VM runbooks (runbooks and log-reading guides)",
         "short": "runbook",
-        "folders": {"lifecycle": "🔄 Lifecycle", "scheduling": "📅 Scheduling", "migration": "🚚 Migration",
-                    "networking": "🌐 Networking", "volumes": "💾 Volumes", "diagnostics": "🩺 Diagnostics",
-                    "logs": "📜 Logs", "recovery": "🚑 Recovery"},
+        "folders": {"lifecycle": "Lifecycle", "scheduling": "Scheduling", "migration": "Migration",
+                    "networking": "Networking", "volumes": "Volumes", "diagnostics": "Diagnostics",
+                    "logs": "Logs", "recovery": "Recovery"},
     },
     "deploy": {
-        "label": "🏗️ Deployment patterns",
+        "label": "Deployment patterns",
         "what": "in the deployment patterns",
         "short": "deployment-pattern",
-        "folders": {"topologies": "🏗️ Topologies", "networking": "🌐 Networking", "storage": "💾 Storage",
-                    "configuration": "🧾 Configuration", "services": "🧩 Services",
-                    "deployment-errors": "🧯 Deployment errors", "operations": "⚙️ Operations",
-                    "version-notes": "📌 Version notes", "comparisons": "⚖️ Comparisons"},
+        "folders": {"topologies": "Topologies", "networking": "Networking", "storage": "Storage",
+                    "configuration": "Configuration", "services": "Services",
+                    "deployment-errors": "Deployment errors", "operations": "Operations",
+                    "version-notes": "Version notes", "comparisons": "Comparisons"},
     },
 }
 # Sentences that hold only while no page is validated: flagged once a page is.
@@ -137,7 +137,7 @@ def pie(t):
 def repo_blocks(name, folders):
     conf = REPOS[name]
     order = list(conf["folders"]) + sorted(f for f in folders if f not in conf["folders"])
-    rows = [(conf["folders"].get(f, f"📁 {f.replace('-', ' ').capitalize()}"), folders[f]) for f in order
+    rows = [(conf["folders"].get(f, f"{f.replace('-', ' ').capitalize()}"), folders[f]) for f in order
             if folders.get(f)]
     t = total(folders)
     return {
@@ -147,19 +147,12 @@ def repo_blocks(name, folders):
 
 
 def home_block(t, n):
-    """The three statuses with their counts, for the section on trust of the home page."""
-    meanings = (
-        ("draft", "Not yet run by anyone other than its author."),
-        ("lab-verified", "Run on a lab by someone other than its author."),
-        ("validated", "Confirmed by a human operator on a real platform."),
-    )
-    lines = [f"    <p>{n} runbooks and deployment patterns today."
-             f"{'' if t['validated'] else ' None is validated yet: you could be the first to confirm one.'}</p>",
-             '    <ul class="statuses">']
-    for status, meaning in meanings:
-        css = "" if t[status] else ' class="none"'
-        lines.append(f'      <li{css}><strong class="count">{t[status]}</strong><code>{status}</code>{meaning}</li>')
-    return "\n".join(lines + ["    </ul>"])
+    """One line for the section on trust of the home page: a newcomer does not need three counters."""
+    if t["validated"]:
+        return (f"    <p>{n} runbooks and deployment patterns today. Each says under its title how far it was checked; "
+                f"{t['validated']} {'is' if t['validated'] == 1 else 'are'} confirmed on a real platform.</p>")
+    return (f"    <p>{n} runbooks and deployment patterns today. Each says under its title how far it was checked. "
+            "None is confirmed on a real platform yet: you could be the first.</p>")
 
 
 def hub_blocks(counts):

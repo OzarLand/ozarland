@@ -58,7 +58,7 @@ last_verified: 2026-10-18
 Every page ends with a one-line summary of where it comes from, after a horizontal rule, so that a reader does not
 have to read the front matter:
 
-> *Provenance: written by agent:ozarland-author, from a lab run on 2026.1. Reviewed in its pull request (see the
+> *Provenance: written by an AI agent, from a lab run on 2026.1. Reviewed in its pull request (see the
 > page history). Checked by a human operator: not yet.*
 
 The author writes the first two parts. The last part changes when a human operator confirms the page: whoever adds

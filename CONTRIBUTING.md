@@ -18,7 +18,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    new([New to OpenStack]) --> path[Newcomer path]
+    new([New to OpenStack]) --> path[Newcomer pages]
     vm([Problem with a VM]) --> runbooks[VM runbooks]
     deploy([Deploying a platform]) --> patterns[Deployment patterns]
     path --> runbooks

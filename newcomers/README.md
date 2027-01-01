@@ -1,18 +1,20 @@
-# Newcomer path
+# Newcomer pages
+
+The path of OzarLand, in six stages, is on [ozarland.com](https://ozarland.com/#path). These pages go with it.
 
 Five short pages, to read in order. Together they take about an hour. You do not need any particular deployment
 tool.
 
 **Never seen OpenStack at all?** Read [Cloud basics](https://academy.ozarland.com/village/) first: it explains the
 same services one need at a time, with no jargon. Then come back here. Whenever a word is not explained, the
-[glossary](glossary.md) has it in one line.
+[glossary](https://academy.ozarland.com/village/glossary/) has it in one line.
 
 | Step | Page | What you get |
 |---|---|---|
-| 1 | [The OpenStack services, for operators](openstack-services.md) | What each service does, what it depends on, what usually breaks |
-| 2 | [Glossary](glossary.md) | Skim it once, then keep it open: the words of runbooks and discussions, one line each |
-| 3 | [How to read a runbook](how-to-read-a-runbook.md) | The structure of every page, what the statuses and the ⚠️ / 🛑 warnings mean |
-| 4 | [Reading path through the runbooks](reading-path.md) | The published runbooks in a sensible order, from understanding to incidents |
+| 1 | [The OpenStack services, for operators](https://academy.ozarland.com/village/17-the-openstack-services-for-operators/) | What each service does, what it depends on, what usually breaks |
+| 2 | [Glossary](https://academy.ozarland.com/village/glossary/) | Skim it once, then keep it open: the words of runbooks and discussions, one line each |
+| 3 | [How to read a runbook](https://academy.ozarland.com/runbooks/how-to-read-a-runbook/) | The structure of every page, what the statuses and the ⚠️ / 🛑 warnings mean |
+| 4 | [Reading order through the runbooks](reading-path.md) | The published runbooks in a sensible order, from understanding to incidents |
 | 5 | [Your first contribution](first-contribution.md) | How to give back, starting with ten-minute contributions |
 
 Then pick a task labelled **`good first contribution`** in any OzarLand repository. Each one says what to do, where,

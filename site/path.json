@@ -41,12 +41,12 @@
             {"kind": "read", "title": "Behind the APIs", "url": "https://academy.ozarland.com/village/14-behind-the-town-hall/"},
             {"kind": "read", "title": "Four more services", "url": "https://academy.ozarland.com/village/15-the-specialised-workshops/"},
             {"kind": "read", "title": "It runs. What now?", "url": "https://academy.ozarland.com/village/16-the-village-runs/"},
-            {"kind": "read", "title": "The OpenStack services, for operators", "url": "https://github.com/OzarLand/ozarland/blob/main/newcomers/openstack-services.md"}
+            {"kind": "read", "title": "The OpenStack services, for operators", "url": "https://academy.ozarland.com/village/17-the-openstack-services-for-operators/"}
           ]
         }
       ],
       "look": [
-        {"title": "Glossary", "url": "https://github.com/OzarLand/ozarland/blob/main/newcomers/glossary.md"}
+        {"title": "Glossary", "url": "https://academy.ozarland.com/village/glossary/"}
       ]
     },
     {
@@ -181,6 +181,14 @@
             {"kind": "lab", "title": "The server that does not come back", "url": "https://labs.ozarland.com/labs/servers-replace/", "minutes": 35},
             {"kind": "lab", "title": "Five years in the racks", "url": "https://labs.ozarland.com/labs/servers-years/", "minutes": 60}
           ]
+        },
+        {
+          "title": "Upgrade",
+          "steps": [
+            {"kind": "read", "title": "From 2025.1 to 2026.1: what changes", "url": "https://academy.ozarland.com/deploy/version-notes/2025.1-to-2026.1/"},
+            {"kind": "read", "title": "Upgrade to 2026.1", "url": "https://academy.ozarland.com/day2/2026.1/operations/upgrade/"},
+            {"kind": "read", "title": "An upgrade from 2025.1 to 2026.1, as it went on a lab", "url": "https://academy.ozarland.com/deploy/version-notes/upgrade-report-2025.1-to-2026.1-all-in-one-lab/"}
+          ]
         }
       ],
       "look": [
@@ -198,7 +206,7 @@
         {
           "title": "Method",
           "steps": [
-            {"kind": "read", "title": "How to read a runbook", "url": "https://github.com/OzarLand/ozarland/blob/main/newcomers/how-to-read-a-runbook.md"},
+            {"kind": "read", "title": "How to read a runbook", "url": "https://academy.ozarland.com/runbooks/how-to-read-a-runbook/"},
             {"kind": "read", "title": "What a VM creation goes through", "url": "https://academy.ozarland.com/runbooks/diagnostics/what-a-vm-creation-traverses-and-tracing-by-request-id/"},
             {"kind": "read", "title": "Control plane down: what still works", "url": "https://academy.ozarland.com/runbooks/diagnostics/control-plane-down-what-still-works-for-instances/"}
           ]
