@@ -27,6 +27,8 @@ HOME_REPO = "OzarLand/ozarland"
 # Where questions are read, and how a question is recognised there.
 # Modules that left the Academy: their questions stay on GitHub, and leave the page.
 REMOVED = {"Quick lab", "OKD OpenStack lab"}
+# Addresses of those modules in older answers: the words stay, the link goes.
+GONE = ("https://academy.ozarland.com/okd/", "https://academy.ozarland.com/lab/")
 QUESTIONS = {HOME_REPO: lambda i: "kind/question" in labels(i), "OzarLand/ozarland-academy": lambda i: i["title"].startswith("Question")}
 e = html.escape
 
@@ -63,6 +65,8 @@ class Filter(HTMLParser):
         if name == "a":
             url = attributes.get("href") or ""
             if not re.match(r"https?://", url):
+                return
+            if url.startswith(GONE):
                 return
             extra = f' href="{e(url)}" rel="nofollow ugc"'
         self.out.append(f"<{name}{extra}>")
@@ -257,7 +261,7 @@ def build(path):
         "questions": page(path, "questions", "OpenStack questions and answers",
                           "Questions about running OpenStack and their answers, from the GitHub issues of OzarLand. Ask yours with your GitHub account.",
                           top("questions", "Questions and answers", "What operators and learners asked, and what they were answered.", "Ask a question")
-                          + f'\n<div class="wrap body community"><div>{listing(questions(), "questions")}</div>\n{ask}</div>', None, "community.js"),
+                          + f'\n<div class="wrap body community"><div><p class="muted">Older questions say "stops": they are the stages of today.</p>{listing(questions(), "questions")}</div>\n{ask}</div>', None, "community.js"),
         "discussions": page(path, "discussions", "OpenStack discussions",
                             "Discussions between OpenStack operators: symptoms, choices and experience, from the GitHub discussions of OzarLand.",
                             top("discussions", "Discussions", "Compare what you see with other operators. There is not always one right answer.", "Start a discussion")

@@ -33,15 +33,24 @@
 <main id="main" tabindex="-1">
 <section class="incident"><img src="../assets/img/alert.webp" width="1040" height="900" alt="A data centre aisle during an incident: four racks lit in red.">
 <div><h1>What do you see?</h1><p>Each page starts with read-only checks, and says what not to do.</p>
+<form class="find" action="../search/" role="search"><input name="q" type="search" autocomplete="off" spellcheck="false" aria-label="Search a symptom or an error message" placeholder="A symptom or an error message"><button>Search</button></form>
+<h2>One instance</h2>
+<ul>
+<li><a href="https://academy.ozarland.com/runbooks/lifecycle/instance-stuck-in-build-waiting-for-vif-plugged/">Instance stuck in BUILD, then ERROR</a><span>Waiting for vif_plugged</span></li>
+<li><a href="https://academy.ozarland.com/runbooks/networking/instance-unreachable-from-outside/">Instance ACTIVE, but unreachable from outside</a><span>Floating IP, router, security group, one hop at a time</span></li>
+<li><a href="https://academy.ozarland.com/runbooks/networking/new-instance-gets-no-ip-dhcp-agents-down/">A new instance gets no IP address</a><span>The DHCP agents, and what the instance really received</span></li>
+<li><a href="https://academy.ozarland.com/runbooks/lifecycle/instance-stuck-in-deleting/">Instance stuck in deleting</a><span>Deleting it again does nothing</span></li>
+<li><a href="https://academy.ozarland.com/runbooks/volumes/volume-stuck-in-attaching-or-detaching/">Volume stuck in attaching or detaching</a><span>The attach or detach never finishes</span></li>
+</ul>
+<h2>The whole platform</h2>
 <ul>
 <li><a href="https://academy.ozarland.com/runbooks/recovery/compute-host-failure-fence-before-evacuate/">A compute host is unreachable, its instances are down</a><span>Fence before you evacuate</span></li>
 <li><a href="https://academy.ozarland.com/runbooks/recovery/nova-compute-down-instances-still-running/">nova-compute is down, the instances still run</a><span>What still works, and what to check first</span></li>
 <li><a href="https://academy.ozarland.com/runbooks/recovery/rabbitmq-partition-or-alarm-rpc-timeouts/">MessagingTimeout in every service</a><span>RabbitMQ partitioned, blocked by an alarm, or a node missing</span></li>
 <li><a href="https://academy.ozarland.com/runbooks/recovery/galera-cluster-lost-quorum-database-unavailable/">Every API fails on database errors</a><span>The Galera cluster lost quorum</span></li>
 <li><a href="https://academy.ozarland.com/runbooks/scheduling/no-valid-host-with-free-capacity/">&quot;No valid host was found&quot;, although capacity exists</a><span>Placement, filters and what the scheduler really saw</span></li>
-<li><a href="https://academy.ozarland.com/runbooks/lifecycle/instance-stuck-in-build-waiting-for-vif-plugged/">Instance stuck in BUILD, then ERROR</a><span>Waiting for vif_plugged</span></li>
 </ul>
-<a class="all" href="https://academy.ozarland.com/runbooks/#-start-from-what-you-see">Every symptom</a>
+<a class="all" href="https://academy.ozarland.com/runbooks/#start-from-what-you-see">Every symptom</a>
 <a class="all" href="https://academy.ozarland.com/investigations/errors/">You have an exact error message</a></div></section>
 <section class="wrap body after"><h2>When it is over</h2><p>Stage 5 lets you live incidents like these in a lab, before the next one.</p>
 <a class="button" href="../repair/">Stage 5, Repair</a></section>

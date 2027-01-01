@@ -49,5 +49,5 @@ last_verified: <YYYY-MM-DD>
 
 ---
 
-*Provenance: written by <@handle or agent:name>, from <source: an incident, a lab run, upstream documentation>.
+*Provenance: written by <@handle, or "an AI agent">, from <source: an incident, a lab run, upstream documentation>.
 Reviewed in its pull request (see the page history). Checked by a human operator: not yet / <@handle>, <YYYY-MM-DD>.*

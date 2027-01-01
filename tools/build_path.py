@@ -28,7 +28,14 @@ SYMPTOMS = [
     ("recovery/rabbitmq-partition-or-alarm-rpc-timeouts/", "MessagingTimeout in every service", "RabbitMQ partitioned, blocked by an alarm, or a node missing"),
     ("recovery/galera-cluster-lost-quorum-database-unavailable/", "Every API fails on database errors", "The Galera cluster lost quorum"),
     ("scheduling/no-valid-host-with-free-capacity/", '"No valid host was found", although capacity exists', "Placement, filters and what the scheduler really saw"),
+]
+# The same list for one instance: the most frequent case.
+VM_SYMPTOMS = [
     ("lifecycle/instance-stuck-in-build-waiting-for-vif-plugged/", "Instance stuck in BUILD, then ERROR", "Waiting for vif_plugged"),
+    ("networking/instance-unreachable-from-outside/", "Instance ACTIVE, but unreachable from outside", "Floating IP, router, security group, one hop at a time"),
+    ("networking/new-instance-gets-no-ip-dhcp-agents-down/", "A new instance gets no IP address", "The DHCP agents, and what the instance really received"),
+    ("lifecycle/instance-stuck-in-deleting/", "Instance stuck in deleting", "Deleting it again does nothing"),
+    ("volumes/volume-stuck-in-attaching-or-detaching/", "Volume stuck in attaching or detaching", "The attach or detach never finishes"),
 ]
 e = html.escape
 
@@ -157,7 +164,7 @@ def stage_page(path, number, stage):
 <div class="wrap body two">
 <div>
 {groups}
-<p class="muted">The boxes you tick stay in this browser.</p>
+<p class="muted">Tick a box yourself when a step is done: reading a page does not tick it. The boxes stay in this browser.</p>
 </div>
 <aside><h2>To look things up</h2><p>Not part of the path. Open them when you need them.</p>
 {look}
@@ -187,13 +194,20 @@ def advanced_page(path):
 
 
 def incident_page(path):
-    lines = "\n".join(f"<li>{link(RUNBOOKS + url, title)}<span>{e(more)}</span></li>" for url, title, more in SYMPTOMS)
+    def items(symptoms):
+        return "\n".join(f"<li>{link(RUNBOOKS + url, title)}<span>{e(more)}</span></li>" for url, title, more in symptoms)
     main = f"""<section class="incident"><img src="../assets/img/alert.webp" width="1040" height="900" alt="A data centre aisle during an incident: four racks lit in red.">
 <div><h1>What do you see?</h1><p>Each page starts with read-only checks, and says what not to do.</p>
+<form class="find" action="../search/" role="search"><input name="q" type="search" autocomplete="off" spellcheck="false" aria-label="Search a symptom or an error message" placeholder="A symptom or an error message"><button>Search</button></form>
+<h2>One instance</h2>
 <ul>
-{lines}
+{items(VM_SYMPTOMS)}
 </ul>
-<a class="all" href="{RUNBOOKS}#-start-from-what-you-see">Every symptom</a>
+<h2>The whole platform</h2>
+<ul>
+{items(SYMPTOMS)}
+</ul>
+<a class="all" href="{RUNBOOKS}#start-from-what-you-see">Every symptom</a>
 <a class="all" href="https://academy.ozarland.com/investigations/errors/">You have an exact error message</a></div></section>
 <section class="wrap body after"><h2>When it is over</h2><p>Stage 5 lets you live incidents like these in a lab, before the next one.</p>
 <a class="button" href="../repair/">Stage 5, Repair</a></section>"""
@@ -206,6 +220,7 @@ def search_page(path):
 <p>The titles and the descriptions of every lab, page and chapter of the five sites. What you type stays in your browser.</p>
 <div role="search"><input id="q" type="search" autocomplete="off" spellcheck="false" aria-label="Search OzarLand" placeholder="For example: evacuate, rabbitmq, ceph" disabled></div>
 <p id="status" role="status">The search needs JavaScript.</p>
+<p id="help" hidden>Other ways in: <a href="../incident/">choose the symptom</a>, or the <a href="https://academy.ozarland.com/investigations/errors/">index of error messages</a>.</p>
 <ol id="results" class="results"></ol></section>"""
     return page(path, "search", "Search", "Search every lab, runbook, page and chapter of OzarLand.", main, None, "search.js")
 

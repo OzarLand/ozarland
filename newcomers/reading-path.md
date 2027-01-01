@@ -1,14 +1,14 @@
-# Reading path
+# Reading order through the runbooks
 
 An order in which to read the published runbooks of
 [VM runbooks](https://academy.ozarland.com/runbooks/), from understanding how things work to
-handling incidents. Each stage builds on the previous one. Read the "Quick checks" and "Diagnosis" sections first;
+handling incidents. Each part builds on the previous one. Read the "Quick checks" and "Diagnosis" sections first;
 they are read-only and you can try them on a lab or a test project. Leave the steps marked ⚠️ and 🛑 for later, and
 never run them on a platform you do not own.
 
-Keep the [glossary](glossary.md) open while you read.
+Keep the [glossary](https://academy.ozarland.com/village/glossary/) open while you read.
 
-## Stage 1: understand what a request goes through
+## Part 1: understand what a request goes through
 
 1. [What a VM creation traverses, and how to trace one failed boot by request id](https://academy.ozarland.com/runbooks/diagnostics/what-a-vm-creation-traverses-and-tracing-by-request-id/)
    — the path of a boot through Keystone, Nova, Placement, Glance and Neutron, and the one technique you will use
@@ -16,7 +16,7 @@ Keep the [glossary](glossary.md) open while you read.
 2. [Control plane down: what still works for running instances](https://academy.ozarland.com/runbooks/diagnostics/control-plane-down-what-still-works-for-instances/)
    — why an API outage is not a workload outage.
 
-## Stage 2: the first failures you will meet
+## Part 2: the first failures you will meet
 
 3. [No valid host was found, although capacity exists](https://academy.ozarland.com/runbooks/scheduling/no-valid-host-with-free-capacity/)
    — the scheduler, Placement and cells, through the most common provisioning error.
@@ -28,7 +28,7 @@ Keep the [glossary](glossary.md) open while you read.
 6. [Instance has its address and metadata, but is unreachable from outside](https://academy.ozarland.com/runbooks/networking/instance-unreachable-from-outside/)
    — security groups, floating IPs and the router, in the order to check them.
 
-## Stage 3: everyday operations
+## Part 3: everyday operations
 
 7. [Moving instances off a compute host for planned maintenance](https://academy.ozarland.com/runbooks/migration/moving-instances-off-a-host-for-maintenance/)
    — live migration, cold migration and their constraints; the operation behind every patching campaign.
@@ -43,7 +43,7 @@ Keep the [glossary](glossary.md) open while you read.
 11. [CPU steal on pinned instances](https://academy.ozarland.com/runbooks/migration/cpu-steal-on-pinned-instances/)
     — a deeper one: what CPU pinning does and does not isolate.
 
-## Stage 4: incidents
+## Part 4: incidents
 
 12. [VM creation fails platform-wide: check the shared dependencies first](https://academy.ozarland.com/runbooks/diagnostics/vm-creation-fails-platform-wide-check-shared-dependencies/)
     — Galera, RabbitMQ, memcached, the load balancer: what to look at before blaming Nova.
@@ -71,6 +71,6 @@ stuck on a dead L3 agent, stale volume attachments and others. Find them in its
 
 ## Go further
 
-- Next on the newcomer path: [your first contribution](first-contribution.md).
+- Next newcomer page: [your first contribution](first-contribution.md).
 - [VM runbooks](https://academy.ozarland.com/runbooks/#index): the full index, including pages not in this path.
 - [Deployment patterns](https://academy.ozarland.com/deploy/#index): labs and platforms you can practise on.
